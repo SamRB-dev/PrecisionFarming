@@ -57,6 +57,7 @@ gantt
 
 ## Recent commit activity
 
+- 2026-11-28 [2dd689d](https://github.com/SamRB-dev/PrecisionFarming/commit/2dd689d293280f97778f37b0ad0c0f3663061924) — chore: refresh project Gantt
 - 2026-11-27 [2c8611e](https://github.com/SamRB-dev/PrecisionFarming/commit/2c8611e474b795281548e080dfa9a795d7a71b1d) — chore: refresh project Gantt
 - 2026-11-26 [99f7fae](https://github.com/SamRB-dev/PrecisionFarming/commit/99f7fae34bd8ae78298efc6f9d8797262c6f4aa6) — Merge pull request #9 from SamRB-dev/feature/unet-segmentation
 - 2026-11-26 [bd7f9a3](https://github.com/SamRB-dev/PrecisionFarming/commit/bd7f9a372fb24cc8ff52d26af91d42347824c9f4) — Add U-Net V1 and V2 sugar beet segmentation notebooks
@@ -68,7 +69,6 @@ gantt
 - 2026-11-24 [44a49e4](https://github.com/SamRB-dev/PrecisionFarming/commit/44a49e42041cdf25dd97a4b6c0976a3cdb69620e) — chore: refresh project Gantt
 - 2026-11-24 [16a8e8d](https://github.com/SamRB-dev/PrecisionFarming/commit/16a8e8dd043e5f5b28e594161a873b23b7f2f0c0) — Record dataset compilation and additional annotation completion
 - 2026-11-24 [95e4ecd](https://github.com/SamRB-dev/PrecisionFarming/commit/95e4ecd24dea7490e543b820b6bb4a20b153d4c0) — chore: refresh project Gantt
-- 2026-11-24 [32639aa](https://github.com/SamRB-dev/PrecisionFarming/commit/32639aa758bf8ce1b0999000c9c16ce09a849102) — Assign additional annotation to Sadim Rahman
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
