@@ -57,6 +57,7 @@ gantt
 
 ## Recent commit activity
 
+- 2026-11-29 [de16659](https://github.com/SamRB-dev/PrecisionFarming/commit/de16659eb6c4209aa19ce20db8628c2566639adf) — chore: refresh project Gantt
 - 2026-11-28 [2dd689d](https://github.com/SamRB-dev/PrecisionFarming/commit/2dd689d293280f97778f37b0ad0c0f3663061924) — chore: refresh project Gantt
 - 2026-11-27 [2c8611e](https://github.com/SamRB-dev/PrecisionFarming/commit/2c8611e474b795281548e080dfa9a795d7a71b1d) — chore: refresh project Gantt
 - 2026-11-26 [99f7fae](https://github.com/SamRB-dev/PrecisionFarming/commit/99f7fae34bd8ae78298efc6f9d8797262c6f4aa6) — Merge pull request #9 from SamRB-dev/feature/unet-segmentation
@@ -68,7 +69,6 @@ gantt
 - 2026-11-24 [a8044a2](https://github.com/SamRB-dev/PrecisionFarming/commit/a8044a2e1fc43eebee21619b4b99a1e1169a0e14) — chore: refresh project Gantt
 - 2026-11-24 [44a49e4](https://github.com/SamRB-dev/PrecisionFarming/commit/44a49e42041cdf25dd97a4b6c0976a3cdb69620e) — chore: refresh project Gantt
 - 2026-11-24 [16a8e8d](https://github.com/SamRB-dev/PrecisionFarming/commit/16a8e8dd043e5f5b28e594161a873b23b7f2f0c0) — Record dataset compilation and additional annotation completion
-- 2026-11-24 [95e4ecd](https://github.com/SamRB-dev/PrecisionFarming/commit/95e4ecd24dea7490e543b820b6bb4a20b153d4c0) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
