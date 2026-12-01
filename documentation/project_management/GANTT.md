@@ -15,8 +15,6 @@
 | SC-01: Field Survey and Weed Detection using a Drone (Uppaal, sysml) | Sadim Rahman Badhan | 2026-11-23 | 2026-11-23 | done | Task 2: Scenario-based task — Task log |
 | SC-02: Task Coordination and Weed Removal | Oyemade Oluwasholape Daniel | 2026-11-20 | 2026-11-20 | done | Task 2: Scenario-based task — Task log |
 | SC-03: Communication Failure | Md Arman Zaid Efty | 2026-11-20 | 2026-11-20 | done | Task 2: Scenario-based task — Task log |
-| Dataset compilation and additional annotation | Sadim Rahman | 2026-11-24 | 2026-11-24 | done | Task 3: Auto Labelling/Segmentation — Task log |
-| Developed and evaluated two U-Net models (97- and 102-image datasets) for automated sugar beet and weed segmentation, including performance comparison and annotation quality analysis. | Md Arman Zaid Efty | 2026-11-26 | 2026-11-26 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Cross-scenario integration review and traceability | Team | 2026-11-24 | 2026-11-30 | planned | Planning estimate |
 | Use-case completeness validation and verification | Team | 2026-11-24 | 2026-11-30 | planned | Planning estimate |
 | Automated labelling and learning pipeline | Team | 2026-11-24 | 2026-12-11 | planned | Professor milestone planning |
@@ -42,8 +40,6 @@ gantt
     SC-01 Field Survey and Weed Detection using a Drone Uppaal sysml - Sad :done, 2026-11-23, 2026-11-23
     SC-02 Task Coordination and Weed Removal - Oyemade Oluwasholape Daniel :done, 2026-11-20, 2026-11-20
     SC-03 Communication Failure - Md Arman Zaid Efty :done, 2026-11-20, 2026-11-20
-    Dataset compilation and additional annotation - Sadim Rahman :done, 2026-11-24, 2026-11-24
-    Developed and evaluated two U-Net models 97- and 102-image datasets fo :done, 2026-11-26, 2026-11-26
     Cross-scenario integration review and traceability - Team :2026-11-24, 2026-11-30
     Use-case completeness validation and verification - Team :2026-11-24, 2026-11-30
     Automated labelling and learning pipeline - Team :2026-11-24, 2026-12-11
@@ -57,6 +53,9 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-01 [4611346](https://github.com/SamRB-dev/PrecisionFarming/commit/4611346afeb56d25c78fe1f1c756b3312bbf31b8) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
+- 2026-12-01 [b517587](https://github.com/SamRB-dev/PrecisionFarming/commit/b5175879b6eb41a8d29b2f8ac3d29e7daee60198) — Update task log with team members' scenario assignments and completion dates; add Sholapes work on github
+- 2026-11-30 [0301ce6](https://github.com/SamRB-dev/PrecisionFarming/commit/0301ce65d8019fb5409f363482721b69a0ef0921) — chore: refresh project Gantt
 - 2026-11-29 [de16659](https://github.com/SamRB-dev/PrecisionFarming/commit/de16659eb6c4209aa19ce20db8628c2566639adf) — chore: refresh project Gantt
 - 2026-11-28 [2dd689d](https://github.com/SamRB-dev/PrecisionFarming/commit/2dd689d293280f97778f37b0ad0c0f3663061924) — chore: refresh project Gantt
 - 2026-11-27 [2c8611e](https://github.com/SamRB-dev/PrecisionFarming/commit/2c8611e474b795281548e080dfa9a795d7a71b1d) — chore: refresh project Gantt
@@ -66,9 +65,6 @@ gantt
 - 2026-11-26 [f7e9326](https://github.com/SamRB-dev/PrecisionFarming/commit/f7e9326e057e1a51434b4c150540e307d984318d) — Add task details for Md Arman Zaid Efty
 - 2026-11-26 [552e686](https://github.com/SamRB-dev/PrecisionFarming/commit/552e686956b9bc246273c519c0a22b5184d69e18) — chore: refresh project Gantt
 - 2026-11-25 [6b66d3d](https://github.com/SamRB-dev/PrecisionFarming/commit/6b66d3d1da60696a5ccc759a56869538fe795b61) — chore: refresh project Gantt
-- 2026-11-24 [a8044a2](https://github.com/SamRB-dev/PrecisionFarming/commit/a8044a2e1fc43eebee21619b4b99a1e1169a0e14) — chore: refresh project Gantt
-- 2026-11-24 [44a49e4](https://github.com/SamRB-dev/PrecisionFarming/commit/44a49e42041cdf25dd97a4b6c0976a3cdb69620e) — chore: refresh project Gantt
-- 2026-11-24 [16a8e8d](https://github.com/SamRB-dev/PrecisionFarming/commit/16a8e8dd043e5f5b28e594161a873b23b7f2f0c0) — Record dataset compilation and additional annotation completion
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
