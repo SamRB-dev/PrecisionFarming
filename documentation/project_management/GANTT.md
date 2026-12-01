@@ -15,6 +15,8 @@
 | SC-01: Field Survey and Weed Detection using a Drone (Uppaal, sysml) | Sadim Rahman Badhan | 2026-11-23 | 2026-11-23 | done | Task 2: Scenario-based task — Task log |
 | SC-02: Task Coordination and Weed Removal | Oyemade Oluwasholape Daniel | 2026-11-20 | 2026-11-20 | done | Task 2: Scenario-based task — Task log |
 | SC-03: Communication Failure | Md Arman Zaid Efty | 2026-11-20 | 2026-11-20 | done | Task 2: Scenario-based task — Task log |
+| Cross-scenario integration review and traceability,Use-case completeness validation and verification | Oyemade Oluwasholape Daniel | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
+| Model training and evaluation: U-Net + ResNet | Md Arman Zaid Efty | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Cross-scenario integration review and traceability | Team | 2026-11-24 | 2026-11-30 | planned | Planning estimate |
 | Use-case completeness validation and verification | Team | 2026-11-24 | 2026-11-30 | planned | Planning estimate |
 | Automated labelling and learning pipeline | Team | 2026-11-24 | 2026-12-11 | planned | Professor milestone planning |
@@ -40,6 +42,8 @@ gantt
     SC-01 Field Survey and Weed Detection using a Drone Uppaal sysml - Sad :done, 2026-11-23, 2026-11-23
     SC-02 Task Coordination and Weed Removal - Oyemade Oluwasholape Daniel :done, 2026-11-20, 2026-11-20
     SC-03 Communication Failure - Md Arman Zaid Efty :done, 2026-11-20, 2026-11-20
+    Cross-scenario integration review and traceabilityUse-case completenes :done, 2026-11-27, 2026-11-27
+    Model training and evaluation U-Net ResNet - Md Arman Zaid Efty :done, 2026-11-27, 2026-11-27
     Cross-scenario integration review and traceability - Team :2026-11-24, 2026-11-30
     Use-case completeness validation and verification - Team :2026-11-24, 2026-11-30
     Automated labelling and learning pipeline - Team :2026-11-24, 2026-12-11
@@ -53,6 +57,9 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-01 [fb1703b](https://github.com/SamRB-dev/PrecisionFarming/commit/fb1703b39abedb2dd4546df804a5c73c3e19f4ab) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
+- 2026-12-01 [5b00777](https://github.com/SamRB-dev/PrecisionFarming/commit/5b00777b94f2e764697fe6f7dde64a5dc06ba1c6) — Update task log with team members' scenario assignments and completion dates
+- 2026-12-01 [8b1b55f](https://github.com/SamRB-dev/PrecisionFarming/commit/8b1b55f0c879b9bb88f1cbb74e71884e3e54e01c) — chore: refresh project Gantt
 - 2026-12-01 [4611346](https://github.com/SamRB-dev/PrecisionFarming/commit/4611346afeb56d25c78fe1f1c756b3312bbf31b8) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
 - 2026-12-01 [b517587](https://github.com/SamRB-dev/PrecisionFarming/commit/b5175879b6eb41a8d29b2f8ac3d29e7daee60198) — Update task log with team members' scenario assignments and completion dates; add Sholapes work on github
 - 2026-11-30 [0301ce6](https://github.com/SamRB-dev/PrecisionFarming/commit/0301ce65d8019fb5409f363482721b69a0ef0921) — chore: refresh project Gantt
@@ -62,9 +69,6 @@ gantt
 - 2026-11-26 [99f7fae](https://github.com/SamRB-dev/PrecisionFarming/commit/99f7fae34bd8ae78298efc6f9d8797262c6f4aa6) — Merge pull request #9 from SamRB-dev/feature/unet-segmentation
 - 2026-11-26 [bd7f9a3](https://github.com/SamRB-dev/PrecisionFarming/commit/bd7f9a372fb24cc8ff52d26af91d42347824c9f4) — Add U-Net V1 and V2 sugar beet segmentation notebooks
 - 2026-11-26 [e7afd4b](https://github.com/SamRB-dev/PrecisionFarming/commit/e7afd4b8750bcd8be719002b08216ea9eea56738) — chore: refresh project Gantt
-- 2026-11-26 [f7e9326](https://github.com/SamRB-dev/PrecisionFarming/commit/f7e9326e057e1a51434b4c150540e307d984318d) — Add task details for Md Arman Zaid Efty
-- 2026-11-26 [552e686](https://github.com/SamRB-dev/PrecisionFarming/commit/552e686956b9bc246273c519c0a22b5184d69e18) — chore: refresh project Gantt
-- 2026-11-25 [6b66d3d](https://github.com/SamRB-dev/PrecisionFarming/commit/6b66d3d1da60696a5ccc759a56869538fe795b61) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
