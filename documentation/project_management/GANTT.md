@@ -15,6 +15,7 @@
 | SC-01: Field Survey and Weed Detection using a Drone (Uppaal, sysml) | Sadim Rahman Badhan | 2026-11-23 | 2026-11-23 | done | Task 2: Scenario-based task — Task log |
 | SC-02: Task Coordination and Weed Removal | Oyemade Oluwasholape Daniel | 2026-11-20 | 2026-11-20 | done | Task 2: Scenario-based task — Task log |
 | SC-03: Communication Failure | Md Arman Zaid Efty | 2026-11-20 | 2026-11-20 | done | Task 2: Scenario-based task — Task log |
+| Dataset preparation (Dataset.zip)Model training: DeeplabV3+ and ResNet50 | Sadim Rahman Badhan | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Cross-scenario integration review and traceability,Use-case completeness validation and verification | Oyemade Oluwasholape Daniel | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Model training and evaluation: U-Net + ResNet | Md Arman Zaid Efty | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Cross-scenario integration review and traceability | Team | 2026-11-24 | 2026-11-30 | planned | Planning estimate |
@@ -42,6 +43,7 @@ gantt
     SC-01 Field Survey and Weed Detection using a Drone Uppaal sysml - Sad :done, 2026-11-23, 2026-11-23
     SC-02 Task Coordination and Weed Removal - Oyemade Oluwasholape Daniel :done, 2026-11-20, 2026-11-20
     SC-03 Communication Failure - Md Arman Zaid Efty :done, 2026-11-20, 2026-11-20
+    Dataset preparation Dataset.zipModel training DeeplabV3 and ResNet50 - :done, 2026-11-27, 2026-11-27
     Cross-scenario integration review and traceabilityUse-case completenes :done, 2026-11-27, 2026-11-27
     Model training and evaluation U-Net ResNet - Md Arman Zaid Efty :done, 2026-11-27, 2026-11-27
     Cross-scenario integration review and traceability - Team :2026-11-24, 2026-11-30
@@ -57,6 +59,9 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-01 [d7f9eba](https://github.com/SamRB-dev/PrecisionFarming/commit/d7f9eba5821c48dcfbabf0d5252d26dea11be035) — Update task log with dataset preparation details and completion dates for model training
+- 2026-12-01 [6b0167c](https://github.com/SamRB-dev/PrecisionFarming/commit/6b0167c2832386d8d3b81af610cdc6b3a1f3a496) — Add initial versions of SugarBeet UNet notebooks (V1 and V2)
+- 2026-12-01 [94314d6](https://github.com/SamRB-dev/PrecisionFarming/commit/94314d6a4129c4516203d8155f384431bd8282a2) — chore: refresh project Gantt
 - 2026-12-01 [fb1703b](https://github.com/SamRB-dev/PrecisionFarming/commit/fb1703b39abedb2dd4546df804a5c73c3e19f4ab) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
 - 2026-12-01 [5b00777](https://github.com/SamRB-dev/PrecisionFarming/commit/5b00777b94f2e764697fe6f7dde64a5dc06ba1c6) — Update task log with team members' scenario assignments and completion dates
 - 2026-12-01 [8b1b55f](https://github.com/SamRB-dev/PrecisionFarming/commit/8b1b55f0c879b9bb88f1cbb74e71884e3e54e01c) — chore: refresh project Gantt
@@ -66,9 +71,6 @@ gantt
 - 2026-11-29 [de16659](https://github.com/SamRB-dev/PrecisionFarming/commit/de16659eb6c4209aa19ce20db8628c2566639adf) — chore: refresh project Gantt
 - 2026-11-28 [2dd689d](https://github.com/SamRB-dev/PrecisionFarming/commit/2dd689d293280f97778f37b0ad0c0f3663061924) — chore: refresh project Gantt
 - 2026-11-27 [2c8611e](https://github.com/SamRB-dev/PrecisionFarming/commit/2c8611e474b795281548e080dfa9a795d7a71b1d) — chore: refresh project Gantt
-- 2026-11-26 [99f7fae](https://github.com/SamRB-dev/PrecisionFarming/commit/99f7fae34bd8ae78298efc6f9d8797262c6f4aa6) — Merge pull request #9 from SamRB-dev/feature/unet-segmentation
-- 2026-11-26 [bd7f9a3](https://github.com/SamRB-dev/PrecisionFarming/commit/bd7f9a372fb24cc8ff52d26af91d42347824c9f4) — Add U-Net V1 and V2 sugar beet segmentation notebooks
-- 2026-11-26 [e7afd4b](https://github.com/SamRB-dev/PrecisionFarming/commit/e7afd4b8750bcd8be719002b08216ea9eea56738) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
