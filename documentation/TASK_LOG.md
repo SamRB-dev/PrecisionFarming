@@ -31,7 +31,7 @@ This log records completed work and deadlines for the ASB project. The **Date co
 
 | Name | Scenario / assigned work | Date completed | Deadline |
 | --- | --- | --- | --- |
-| Sadim Rahman Badhan | Model training: DeeplabV3+ and ResNet50 |  | 30 Nov 2026 |
+| Sadim Rahman Badhan | Dataset preparation (Dataset.zip)Model training: DeeplabV3+ and ResNet50 | 27 Nov 2026 | 30 Nov 2026 |
 | Oyemade Oluwasholape Daniel | Cross-scenario integration review and traceability,Use-case completeness validation and verification | 27 Nov 2026 | 30 Nov 2026 |
 | Md Arman Zaid Efty | Model training and evaluation: U-Net + ResNet | 27 Nov 2026 | 30 Nov 2026 |
 
