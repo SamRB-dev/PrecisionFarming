@@ -18,9 +18,7 @@
 | Dataset preparation (Dataset.zip)Model training: DeeplabV3+ and ResNet50 | Sadim Rahman Badhan | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Cross-scenario integration review and traceability,Use-case completeness validation and verification | Oyemade Oluwasholape Daniel | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Model training and evaluation: U-Net + ResNet | Md Arman Zaid Efty | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
-| Cross-scenario integration review and traceability | Team | 2026-11-24 | 2026-11-30 | planned | Planning estimate |
-| Use-case completeness validation and verification | Team | 2026-11-24 | 2026-11-30 | planned | Planning estimate |
-| Automated labelling and learning pipeline | Team | 2026-11-24 | 2026-12-11 | planned | Professor milestone planning |
+| Automated labelling and learning pipeline | Team | 2026-11-24 | 2026-12-11 | planned | Planning estimate; pipeline integration not separately confirmed in task log |
 | Integrated coordinated autonomous vehicles and DL | Team | 2026-12-01 | 2026-12-18 | planned | Professor milestone planning |
 | Competition demo preparation and rehearsal | Team | 2026-12-07 | 2026-12-23 | planned | Planning estimate |
 | Final scientific documentation | Team | 2026-12-14 | 2027-01-15 | planned | Planning estimate |
@@ -46,8 +44,6 @@ gantt
     Dataset preparation Dataset.zipModel training DeeplabV3 and ResNet50 - :done, 2026-11-27, 2026-11-27
     Cross-scenario integration review and traceabilityUse-case completenes :done, 2026-11-27, 2026-11-27
     Model training and evaluation U-Net ResNet - Md Arman Zaid Efty :done, 2026-11-27, 2026-11-27
-    Cross-scenario integration review and traceability - Team :2026-11-24, 2026-11-30
-    Use-case completeness validation and verification - Team :2026-11-24, 2026-11-30
     Automated labelling and learning pipeline - Team :2026-11-24, 2026-12-11
     Integrated coordinated autonomous vehicles and DL - Team :2026-12-01, 2026-12-18
     Competition demo preparation and rehearsal - Team :2026-12-07, 2026-12-23
