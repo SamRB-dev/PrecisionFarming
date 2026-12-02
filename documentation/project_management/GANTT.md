@@ -55,18 +55,18 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-01 [f630687](https://github.com/SamRB-dev/PrecisionFarming/commit/f630687f693bceb1303c2a2284b35f1584a29a2c) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 3
+- 2026-12-01 [14880af](https://github.com/SamRB-dev/PrecisionFarming/commit/14880af5caa59bb0e646f5e658064c8322771004) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | v1.0
+- 2026-12-01 [3992904](https://github.com/SamRB-dev/PrecisionFarming/commit/3992904c3cd5234f6efe7f9905b4c4ce1b8070a7) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | v1.0
+- 2026-12-01 [6ae4bbb](https://github.com/SamRB-dev/PrecisionFarming/commit/6ae4bbb5b7594fce298f2a4a26300eb92cd13d69) — Add new notebook for auto-segmentation using DeepLabV3 with ResNet50 v2
+- 2026-12-01 [a661c55](https://github.com/SamRB-dev/PrecisionFarming/commit/a661c555ce6621758f11d21d83fa8259aa5aed87) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 1
+- 2026-12-01 [46aab24](https://github.com/SamRB-dev/PrecisionFarming/commit/46aab24ac27a897c5fbc15ce00cc280c6b1dc9f0) — chore: refresh project Gantt
 - 2026-12-01 [8445067](https://github.com/SamRB-dev/PrecisionFarming/commit/84450671bafc2fecc886210029a17fee60596d61) — Merge pull request #10 from SamRB-dev/schedule-refresh-dec-01
 - 2026-12-01 [adddf00](https://github.com/SamRB-dev/PrecisionFarming/commit/adddf00228d92c838fae694991ec63aa71454516) — Remove duplicate planned verification rows from Gantt
 - 2026-12-01 [1e4b2c3](https://github.com/SamRB-dev/PrecisionFarming/commit/1e4b2c3c99372842a6e4bb99c10f754696b3ab53) — Keep pipeline milestone planned pending integration evidence
 - 2026-12-01 [8d7973b](https://github.com/SamRB-dev/PrecisionFarming/commit/8d7973b6138eae9341d807a23eca81ccc466032a) — Update project overview and timeline for December
 - 2026-12-01 [fd451eb](https://github.com/SamRB-dev/PrecisionFarming/commit/fd451ebfeead205706d8765f7648d22e1d3339f3) — Reconcile milestones with completed task log
 - 2026-12-01 [b002cd8](https://github.com/SamRB-dev/PrecisionFarming/commit/b002cd8f5539505fdd50346f2c8afc17f123a9a5) — chore: refresh project Gantt
-- 2026-12-01 [d7f9eba](https://github.com/SamRB-dev/PrecisionFarming/commit/d7f9eba5821c48dcfbabf0d5252d26dea11be035) — Update task log with dataset preparation details and completion dates for model training
-- 2026-12-01 [6b0167c](https://github.com/SamRB-dev/PrecisionFarming/commit/6b0167c2832386d8d3b81af610cdc6b3a1f3a496) — Add initial versions of SugarBeet UNet notebooks (V1 and V2)
-- 2026-12-01 [94314d6](https://github.com/SamRB-dev/PrecisionFarming/commit/94314d6a4129c4516203d8155f384431bd8282a2) — chore: refresh project Gantt
-- 2026-12-01 [fb1703b](https://github.com/SamRB-dev/PrecisionFarming/commit/fb1703b39abedb2dd4546df804a5c73c3e19f4ab) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
-- 2026-12-01 [5b00777](https://github.com/SamRB-dev/PrecisionFarming/commit/5b00777b94f2e764697fe6f7dde64a5dc06ba1c6) — Update task log with team members' scenario assignments and completion dates
-- 2026-12-01 [8b1b55f](https://github.com/SamRB-dev/PrecisionFarming/commit/8b1b55f0c879b9bb88f1cbb74e71884e3e54e01c) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
