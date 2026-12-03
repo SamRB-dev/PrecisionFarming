@@ -55,6 +55,7 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-02 [cf77985](https://github.com/SamRB-dev/PrecisionFarming/commit/cf779859f78d81b35e54d12a385357b0fad43a8e) — chore: refresh project Gantt
 - 2026-12-01 [f630687](https://github.com/SamRB-dev/PrecisionFarming/commit/f630687f693bceb1303c2a2284b35f1584a29a2c) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 3
 - 2026-12-01 [14880af](https://github.com/SamRB-dev/PrecisionFarming/commit/14880af5caa59bb0e646f5e658064c8322771004) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | v1.0
 - 2026-12-01 [3992904](https://github.com/SamRB-dev/PrecisionFarming/commit/3992904c3cd5234f6efe7f9905b4c4ce1b8070a7) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | v1.0
@@ -66,7 +67,6 @@ gantt
 - 2026-12-01 [1e4b2c3](https://github.com/SamRB-dev/PrecisionFarming/commit/1e4b2c3c99372842a6e4bb99c10f754696b3ab53) — Keep pipeline milestone planned pending integration evidence
 - 2026-12-01 [8d7973b](https://github.com/SamRB-dev/PrecisionFarming/commit/8d7973b6138eae9341d807a23eca81ccc466032a) — Update project overview and timeline for December
 - 2026-12-01 [fd451eb](https://github.com/SamRB-dev/PrecisionFarming/commit/fd451ebfeead205706d8765f7648d22e1d3339f3) — Reconcile milestones with completed task log
-- 2026-12-01 [b002cd8](https://github.com/SamRB-dev/PrecisionFarming/commit/b002cd8f5539505fdd50346f2c8afc17f123a9a5) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
