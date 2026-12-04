@@ -55,18 +55,18 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-03 [4eaf772](https://github.com/SamRB-dev/PrecisionFarming/commit/4eaf772a803dc898c0db61c1b03b2d68c34d6e24) — Delete SugarBeet_UNet_V3_Random.ipynb
+- 2026-12-03 [ef2db50](https://github.com/SamRB-dev/PrecisionFarming/commit/ef2db50c751aa0e30e57635df7d55faf644ab938) — Update V3 Random with threshold calibration, TTA and Dice loss experiment
+- 2026-12-03 [9bf9faf](https://github.com/SamRB-dev/PrecisionFarming/commit/9bf9faf4f87b680e6d2d1528d797408319d53af1) — Created using Colab
+- 2026-12-03 [91ff938](https://github.com/SamRB-dev/PrecisionFarming/commit/91ff9384395933b010347d79fa7976cc3552393f) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 5
+- 2026-12-03 [87fd61d](https://github.com/SamRB-dev/PrecisionFarming/commit/87fd61da339727b6ad24fc0088e0b020f9eb65dc) — Merge pull request #11 from SamRB-dev/feature/unet-segmentation
+- 2026-12-03 [24990bc](https://github.com/SamRB-dev/PrecisionFarming/commit/24990bc89a24ffda3fd3f3948b1d02bf36f6d112) — V3 Unet
+- 2026-12-03 [8f73fcf](https://github.com/SamRB-dev/PrecisionFarming/commit/8f73fcf34e2f214362a042407548bad35551dd8f) — Created using Colab
+- 2026-12-03 [3814c33](https://github.com/SamRB-dev/PrecisionFarming/commit/3814c33f368fcf187451e6be8858bc007ce97fca) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 3
+- 2026-12-03 [5f9c0d4](https://github.com/SamRB-dev/PrecisionFarming/commit/5f9c0d471fcf06927db1c9979ab1b0a5a05bd70d) — chore: refresh project Gantt
 - 2026-12-02 [cf77985](https://github.com/SamRB-dev/PrecisionFarming/commit/cf779859f78d81b35e54d12a385357b0fad43a8e) — chore: refresh project Gantt
 - 2026-12-01 [f630687](https://github.com/SamRB-dev/PrecisionFarming/commit/f630687f693bceb1303c2a2284b35f1584a29a2c) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 3
 - 2026-12-01 [14880af](https://github.com/SamRB-dev/PrecisionFarming/commit/14880af5caa59bb0e646f5e658064c8322771004) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | v1.0
-- 2026-12-01 [3992904](https://github.com/SamRB-dev/PrecisionFarming/commit/3992904c3cd5234f6efe7f9905b4c4ce1b8070a7) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | v1.0
-- 2026-12-01 [6ae4bbb](https://github.com/SamRB-dev/PrecisionFarming/commit/6ae4bbb5b7594fce298f2a4a26300eb92cd13d69) — Add new notebook for auto-segmentation using DeepLabV3 with ResNet50 v2
-- 2026-12-01 [a661c55](https://github.com/SamRB-dev/PrecisionFarming/commit/a661c555ce6621758f11d21d83fa8259aa5aed87) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 1
-- 2026-12-01 [46aab24](https://github.com/SamRB-dev/PrecisionFarming/commit/46aab24ac27a897c5fbc15ce00cc280c6b1dc9f0) — chore: refresh project Gantt
-- 2026-12-01 [8445067](https://github.com/SamRB-dev/PrecisionFarming/commit/84450671bafc2fecc886210029a17fee60596d61) — Merge pull request #10 from SamRB-dev/schedule-refresh-dec-01
-- 2026-12-01 [adddf00](https://github.com/SamRB-dev/PrecisionFarming/commit/adddf00228d92c838fae694991ec63aa71454516) — Remove duplicate planned verification rows from Gantt
-- 2026-12-01 [1e4b2c3](https://github.com/SamRB-dev/PrecisionFarming/commit/1e4b2c3c99372842a6e4bb99c10f754696b3ab53) — Keep pipeline milestone planned pending integration evidence
-- 2026-12-01 [8d7973b](https://github.com/SamRB-dev/PrecisionFarming/commit/8d7973b6138eae9341d807a23eca81ccc466032a) — Update project overview and timeline for December
-- 2026-12-01 [fd451eb](https://github.com/SamRB-dev/PrecisionFarming/commit/fd451ebfeead205706d8765f7648d22e1d3339f3) — Reconcile milestones with completed task log
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
