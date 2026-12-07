@@ -55,8 +55,11 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-06 [b358457](https://github.com/SamRB-dev/PrecisionFarming/commit/b35845795182f82e1293245ecf42dd85c6b16423) — Merge pull request #12 from SamRB-dev/integrated-uppaal-model
+- 2026-12-06 [87a0fde](https://github.com/SamRB-dev/PrecisionFarming/commit/87a0fde8167a5b16a1b73ee49489cc3119562f42) — chore: refresh project Gantt
 - 2026-12-05 [0679f15](https://github.com/SamRB-dev/PrecisionFarming/commit/0679f1543dd96259c5cad0f1eda4896ec8352312) — chore: refresh project Gantt
 - 2026-12-04 [8049341](https://github.com/SamRB-dev/PrecisionFarming/commit/80493411b82489832f8d1158c41c8884436a2647) — chore: refresh project Gantt
+- 2026-12-04 [3afabfc](https://github.com/SamRB-dev/PrecisionFarming/commit/3afabfcff1ef28026b7a3e110df557ac514ac00c) — Add integrated UPPAAL model for all three scenarios
 - 2026-12-03 [4eaf772](https://github.com/SamRB-dev/PrecisionFarming/commit/4eaf772a803dc898c0db61c1b03b2d68c34d6e24) — Delete SugarBeet_UNet_V3_Random.ipynb
 - 2026-12-03 [ef2db50](https://github.com/SamRB-dev/PrecisionFarming/commit/ef2db50c751aa0e30e57635df7d55faf644ab938) — Update V3 Random with threshold calibration, TTA and Dice loss experiment
 - 2026-12-03 [9bf9faf](https://github.com/SamRB-dev/PrecisionFarming/commit/9bf9faf4f87b680e6d2d1528d797408319d53af1) — Created using Colab
@@ -64,9 +67,6 @@ gantt
 - 2026-12-03 [87fd61d](https://github.com/SamRB-dev/PrecisionFarming/commit/87fd61da339727b6ad24fc0088e0b020f9eb65dc) — Merge pull request #11 from SamRB-dev/feature/unet-segmentation
 - 2026-12-03 [24990bc](https://github.com/SamRB-dev/PrecisionFarming/commit/24990bc89a24ffda3fd3f3948b1d02bf36f6d112) — V3 Unet
 - 2026-12-03 [8f73fcf](https://github.com/SamRB-dev/PrecisionFarming/commit/8f73fcf34e2f214362a042407548bad35551dd8f) — Created using Colab
-- 2026-12-03 [3814c33](https://github.com/SamRB-dev/PrecisionFarming/commit/3814c33f368fcf187451e6be8858bc007ce97fca) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 3
-- 2026-12-03 [5f9c0d4](https://github.com/SamRB-dev/PrecisionFarming/commit/5f9c0d471fcf06927db1c9979ab1b0a5a05bd70d) — chore: refresh project Gantt
-- 2026-12-02 [cf77985](https://github.com/SamRB-dev/PrecisionFarming/commit/cf779859f78d81b35e54d12a385357b0fad43a8e) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
