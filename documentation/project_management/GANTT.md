@@ -55,6 +55,7 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-07 [73709d8](https://github.com/SamRB-dev/PrecisionFarming/commit/73709d85430dcaa826152715104c692ba22207a0) — chore: refresh project Gantt
 - 2026-12-06 [b358457](https://github.com/SamRB-dev/PrecisionFarming/commit/b35845795182f82e1293245ecf42dd85c6b16423) — Merge pull request #12 from SamRB-dev/integrated-uppaal-model
 - 2026-12-06 [87a0fde](https://github.com/SamRB-dev/PrecisionFarming/commit/87a0fde8167a5b16a1b73ee49489cc3119562f42) — chore: refresh project Gantt
 - 2026-12-05 [0679f15](https://github.com/SamRB-dev/PrecisionFarming/commit/0679f1543dd96259c5cad0f1eda4896ec8352312) — chore: refresh project Gantt
@@ -66,7 +67,6 @@ gantt
 - 2026-12-03 [91ff938](https://github.com/SamRB-dev/PrecisionFarming/commit/91ff9384395933b010347d79fa7976cc3552393f) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 5
 - 2026-12-03 [87fd61d](https://github.com/SamRB-dev/PrecisionFarming/commit/87fd61da339727b6ad24fc0088e0b020f9eb65dc) — Merge pull request #11 from SamRB-dev/feature/unet-segmentation
 - 2026-12-03 [24990bc](https://github.com/SamRB-dev/PrecisionFarming/commit/24990bc89a24ffda3fd3f3948b1d02bf36f6d112) — V3 Unet
-- 2026-12-03 [8f73fcf](https://github.com/SamRB-dev/PrecisionFarming/commit/8f73fcf34e2f214362a042407548bad35551dd8f) — Created using Colab
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
