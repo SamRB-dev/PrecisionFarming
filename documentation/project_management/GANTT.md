@@ -55,6 +55,7 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-10 [ac8b912](https://github.com/SamRB-dev/PrecisionFarming/commit/ac8b9127e4422361686e417d957553a2aa5bbcd1) — chore: refresh project Gantt
 - 2026-12-09 [47d1024](https://github.com/SamRB-dev/PrecisionFarming/commit/47d1024068dbcaea4edcec08722ea2474a89c35c) — chore: refresh project Gantt
 - 2026-12-08 [e2027db](https://github.com/SamRB-dev/PrecisionFarming/commit/e2027db9f350e7351dfc5e0a562faa90b58504e1) — chore: refresh project Gantt
 - 2026-12-07 [73709d8](https://github.com/SamRB-dev/PrecisionFarming/commit/73709d85430dcaa826152715104c692ba22207a0) — chore: refresh project Gantt
@@ -66,7 +67,6 @@ gantt
 - 2026-12-03 [4eaf772](https://github.com/SamRB-dev/PrecisionFarming/commit/4eaf772a803dc898c0db61c1b03b2d68c34d6e24) — Delete SugarBeet_UNet_V3_Random.ipynb
 - 2026-12-03 [ef2db50](https://github.com/SamRB-dev/PrecisionFarming/commit/ef2db50c751aa0e30e57635df7d55faf644ab938) — Update V3 Random with threshold calibration, TTA and Dice loss experiment
 - 2026-12-03 [9bf9faf](https://github.com/SamRB-dev/PrecisionFarming/commit/9bf9faf4f87b680e6d2d1528d797408319d53af1) — Created using Colab
-- 2026-12-03 [91ff938](https://github.com/SamRB-dev/PrecisionFarming/commit/91ff9384395933b010347d79fa7976cc3552393f) — Kaggle Notebook | AutoSegmentation DeepLabV3+ ResNet50 | Version 5
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
