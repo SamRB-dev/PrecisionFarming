@@ -55,6 +55,7 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-13 [40adfe5](https://github.com/SamRB-dev/PrecisionFarming/commit/40adfe5d0f62171050ba8304c443a7487cf5f916) — chore: refresh project Gantt
 - 2026-12-12 [917dcdf](https://github.com/SamRB-dev/PrecisionFarming/commit/917dcdf9a4fc1f63f5815036c3f1f7bae53a487c) — chore: refresh project Gantt
 - 2026-12-11 [241c1d7](https://github.com/SamRB-dev/PrecisionFarming/commit/241c1d7d99d36cef66f04b39d9c98528dd360a4d) — chore: refresh project Gantt
 - 2026-12-10 [ac8b912](https://github.com/SamRB-dev/PrecisionFarming/commit/ac8b9127e4422361686e417d957553a2aa5bbcd1) — chore: refresh project Gantt
@@ -66,7 +67,6 @@ gantt
 - 2026-12-05 [0679f15](https://github.com/SamRB-dev/PrecisionFarming/commit/0679f1543dd96259c5cad0f1eda4896ec8352312) — chore: refresh project Gantt
 - 2026-12-04 [8049341](https://github.com/SamRB-dev/PrecisionFarming/commit/80493411b82489832f8d1158c41c8884436a2647) — chore: refresh project Gantt
 - 2026-12-04 [3afabfc](https://github.com/SamRB-dev/PrecisionFarming/commit/3afabfcff1ef28026b7a3e110df557ac514ac00c) — Add integrated UPPAAL model for all three scenarios
-- 2026-12-03 [4eaf772](https://github.com/SamRB-dev/PrecisionFarming/commit/4eaf772a803dc898c0db61c1b03b2d68c34d6e24) — Delete SugarBeet_UNet_V3_Random.ipynb
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
