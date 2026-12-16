@@ -39,6 +39,7 @@ import re
 import io
 import sys
 import time
+import argparse
 
 
 def log(message):
@@ -54,6 +55,8 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 BASELINE_ZIP = DATA_DIR / "images.zip"
 INDIVIDUAL_DIR = DATA_DIR / "individual_annotation_samples"
+ORIGINALS_ZIP = None
+EXTRA_ANNOTATION_ZIPS = []
 OUTPUT_DIR = PROJECT_ROOT / "final_dataset"
 OUTPUT_ZIP = OUTPUT_DIR / "dataset.zip"
 REPORT_PATH = OUTPUT_DIR / "build_report.txt"
@@ -244,8 +247,15 @@ def stem_key(stem):
     return normalize_stem(Path(stem).stem)
 
 
+def annotation_stem(name):
+    """Remove a recording prefix from names such as DJI_0104__DJI_0113."""
+    stem = Path(name).stem
+    match = re.match(r"DJI[_-]?\d{4}__(.+)$", stem, re.IGNORECASE)
+    return match.group(1) if match else stem
+
+
 def pair_key(group, stem):
-    return (normalize_stem(group or ""), stem_key(stem))
+    return (normalize_stem(group or ""), stem_key(annotation_stem(stem)))
 
 
 def group_from_archive_path(path):
@@ -275,6 +285,44 @@ def load_original_images_from_archive(archive_path):
     except Exception as e:
         log(f"  Could not read originals archive {archive_path}: {e}")
     return result
+
+
+def candidate_annotation_files(annotation_dir):
+    """Decode loose semantic-mask files inside an annotated directory tree."""
+    mapping = dict(CLASS_RGB)
+    for mapping_path in annotation_dir.rglob("*"):
+        if not mapping_path.is_file() or mapping_path.suffix.lower() not in {".txt", ".png"}:
+            continue
+        if any(token in mapping_path.name.lower() for token in ("label", "color", "map")):
+            try:
+                parsed = parse_mapping_text(mapping_path.read_bytes())
+            except OSError:
+                continue
+            if parsed:
+                mapping.update(parsed)
+
+    candidates = []
+    for path in annotation_dir.rglob("*"):
+        if not path.is_file() or path.suffix.lower() not in {".png", ".tif", ".tiff", ".bmp"}:
+            continue
+        normalized_parts = [part.lower() for part in path.parts]
+        if "original" in normalized_parts or "images" in normalized_parts:
+            continue
+        if "segmentationobject" in path.as_posix().lower() or "object" in path.parent.name.lower():
+            continue
+        try:
+            data = path.read_bytes()
+        except OSError as exc:
+            log(f"  WARNING: cannot read annotation {path}: {exc}")
+            continue
+        if is_mapping_file(path.name, data):
+            continue
+        arr, error = decode_semantic_mask(data, mapping)
+        if arr is not None:
+            candidates.append((path.name, data, arr, str(path)))
+        else:
+            log(f"  WARNING: skipped {path.name}: {error}")
+    return candidates
 
 
 def make_lookup(entries):
@@ -317,11 +365,30 @@ def add_image_and_mask(out_images, out_masks, image_name, image_data, mask_array
     return True, None
 
 
+def parse_args():
+    """Read optional paths so external original and annotation ZIPs can be supplied."""
+    parser = argparse.ArgumentParser(description="Build the Precision Farming semantic dataset.")
+    parser.add_argument("--baseline", type=Path, default=BASELINE_ZIP, help="Baseline images/masks ZIP.")
+    parser.add_argument("--annotations", type=Path, action="append", default=[], help="Annotation ZIP; repeatable.")
+    parser.add_argument("--originals", type=Path, default=None, help="Original DJI_0104 images ZIP.")
+    parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR, help="Output directory.")
+    return parser.parse_args()
+
+
 def main():
+    global BASELINE_ZIP, OUTPUT_DIR, OUTPUT_ZIP, REPORT_PATH, MANIFEST_PATH, ORIGINALS_ZIP, EXTRA_ANNOTATION_ZIPS
+    args = parse_args()
+    BASELINE_ZIP = args.baseline.resolve()
+    OUTPUT_DIR = args.output_dir.resolve()
+    OUTPUT_ZIP = OUTPUT_DIR / "dataset.zip"
+    REPORT_PATH = OUTPUT_DIR / "build_report.txt"
+    MANIFEST_PATH = OUTPUT_DIR / "manifest.csv"
+    ORIGINALS_ZIP = args.originals.resolve() if args.originals else None
+    EXTRA_ANNOTATION_ZIPS = [path.resolve() for path in args.annotations]
     if not BASELINE_ZIP.exists():
         sys.exit(f"Baseline ZIP not found: {BASELINE_ZIP}")
-    if not INDIVIDUAL_DIR.exists():
-        sys.exit(f"Annotation directory not found: {INDIVIDUAL_DIR}")
+    if not INDIVIDUAL_DIR.exists() and not EXTRA_ANNOTATION_ZIPS:
+        sys.exit(f"Annotation directory not found and no --annotations ZIP supplied: {INDIVIDUAL_DIR}")
 
     build_start = time.time()
     log("=" * 72)
@@ -384,15 +451,16 @@ def main():
         log("[2/5] Scanning annotation ZIP archives (this can take time)...")
         semantic_lookup = {}
         original_images_0104 = {}
-        archive_paths = [p for p in INDIVIDUAL_DIR.rglob("*.zip") if not is_original_archive(p)]
+        archive_paths = [p for p in INDIVIDUAL_DIR.rglob("*.zip") if not is_original_archive(p)] if INDIVIDUAL_DIR.exists() else []
+        archive_paths.extend(p for p in EXTRA_ANNOTATION_ZIPS if p not in archive_paths)
         log(f"Found {len(archive_paths)} annotation ZIP archives (original-image ZIPs skipped).")
         scan_start = time.time()
         for archive_idx, archive_path in enumerate(archive_paths, 1):
-            group = group_from_archive_path(archive_path)
-            log(f"\\nArchive [{archive_idx}/{len(archive_paths)}]: {archive_path.relative_to(INDIVIDUAL_DIR)}")
+            group = "DJI_0104" if "DJI_0104" in str(archive_path).upper() or archive_path in EXTRA_ANNOTATION_ZIPS else group_from_archive_path(archive_path)
+            log(f"\\nArchive [{archive_idx}/{len(archive_paths)}]: {archive_path}")
             try:
                 with ZipFile(archive_path, "r") as zf:
-                    report["source_archives"].append(str(archive_path.relative_to(DATA_DIR)))
+                    report["source_archives"].append(str(archive_path))
                     candidates = candidate_annotation_entries(zf)
                     log(f"  Semantic masks decoded: {len(candidates)}")
                     for name, data, arr in candidates:
@@ -404,11 +472,27 @@ def main():
                 report["warnings"].append(f"Archive scan issue {archive_path}: {e}")
                 log(f"  WARNING: {e}")
 
+        # Also scan loose mask files stored directly under DJI_0104/annotated/.
+        annotated_dirs = sorted(
+            path for path in INDIVIDUAL_DIR.rglob("*")
+            if path.is_dir() and path.name.lower() == "annotated"
+        ) if INDIVIDUAL_DIR.exists() else []
+        for annotated_dir in annotated_dirs:
+            group = group_from_name(str(annotated_dir)) or group_from_name(str(annotated_dir.parent))
+            candidates = candidate_annotation_files(annotated_dir)
+            log(f"Loose annotations in {annotated_dir}: {len(candidates)} semantic masks decoded")
+            for name, data, arr, source_path in candidates:
+                semantic_lookup.setdefault(pair_key(group, name), []).append((name, arr, source_path))
+
         # Read DJI_0104 original images separately, without decoding them as masks.
-        original_zip_paths = [p for p in INDIVIDUAL_DIR.rglob("*.zip") if is_original_archive(p) and "DJI_0104" in str(p).upper()]
+        original_zip_paths = [p for p in INDIVIDUAL_DIR.rglob("*.zip") if is_original_archive(p) and "DJI_0104" in str(p).upper()] if INDIVIDUAL_DIR.exists() else []
+        if ORIGINALS_ZIP:
+            original_zip_paths.append(ORIGINALS_ZIP)
         for orig_path in original_zip_paths:
-            log(f"Reading DJI_0104 original images: {orig_path.relative_to(INDIVIDUAL_DIR)}")
-            original_images_0104.update(load_original_images_from_archive(orig_path))
+            log(f"Reading DJI_0104 original images: {orig_path}")
+            loaded_originals = load_original_images_from_archive(orig_path)
+            original_images_0104.update(loaded_originals)
+            log(f"  Original images indexed: {len(loaded_originals)}")
 
         log(f"\nArchive scan finished in {time.time()-scan_start:.1f}s; annotation stem keys indexed: {len(semantic_lookup)}")
         log("[3/5] Matching baseline images and preparing masks...")
@@ -520,7 +604,7 @@ def main():
             "", "Dimension errors:", *(f"- {x}" for x in report["dimension_errors"]),
             "", "Bad masks:", *(f"- {x}" for x in report["bad_masks"]),
         ]
-        REPORT_PATH.write_text("\\n".join(report_lines), encoding="utf-8")
+        REPORT_PATH.write_text("\n".join(report_lines), encoding="utf-8")
 
         if OUTPUT_ZIP.exists():
             backup = OUTPUT_ZIP.with_suffix(".zip.bak")
