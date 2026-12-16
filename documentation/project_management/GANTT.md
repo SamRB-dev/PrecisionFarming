@@ -57,6 +57,9 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-16 [aadbf78](https://github.com/SamRB-dev/PrecisionFarming/commit/aadbf78664337e5b840f8495685735ba2295b0f8) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
+- 2026-12-16 [7a0a5ca](https://github.com/SamRB-dev/PrecisionFarming/commit/7a0a5ca5bba171000fe67e49c41941a746ef959b) — New batch of annotated data: Restructured
+- 2026-12-16 [8ec4352](https://github.com/SamRB-dev/PrecisionFarming/commit/8ec4352bfba1b5b1a49a7658649c1685f1ce6e1c) — chore: refresh project Gantt
 - 2026-12-16 [02b82eb](https://github.com/SamRB-dev/PrecisionFarming/commit/02b82eb18fb6353f0b04e58c571448f537434892) — Update Task 3 deadline and add additional annotation task
 - 2026-12-16 [60eb7cb](https://github.com/SamRB-dev/PrecisionFarming/commit/60eb7cb75e864d060572fe9760ed5661925b89fc) — chore: refresh project Gantt
 - 2026-12-15 [5efee59](https://github.com/SamRB-dev/PrecisionFarming/commit/5efee59dcf781f493ce8d9e1e67404559731fb4d) — Add 12 newly annotated DJI_0104 images
@@ -66,9 +69,6 @@ gantt
 - 2026-12-11 [241c1d7](https://github.com/SamRB-dev/PrecisionFarming/commit/241c1d7d99d36cef66f04b39d9c98528dd360a4d) — chore: refresh project Gantt
 - 2026-12-10 [ac8b912](https://github.com/SamRB-dev/PrecisionFarming/commit/ac8b9127e4422361686e417d957553a2aa5bbcd1) — chore: refresh project Gantt
 - 2026-12-09 [47d1024](https://github.com/SamRB-dev/PrecisionFarming/commit/47d1024068dbcaea4edcec08722ea2474a89c35c) — chore: refresh project Gantt
-- 2026-12-08 [e2027db](https://github.com/SamRB-dev/PrecisionFarming/commit/e2027db9f350e7351dfc5e0a562faa90b58504e1) — chore: refresh project Gantt
-- 2026-12-07 [73709d8](https://github.com/SamRB-dev/PrecisionFarming/commit/73709d85430dcaa826152715104c692ba22207a0) — chore: refresh project Gantt
-- 2026-12-06 [b358457](https://github.com/SamRB-dev/PrecisionFarming/commit/b35845795182f82e1293245ecf42dd85c6b16423) — Merge pull request #12 from SamRB-dev/integrated-uppaal-model
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
