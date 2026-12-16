@@ -18,6 +18,7 @@
 | Dataset preparation (Dataset.zip)Model training: DeeplabV3+ and ResNet50 | Sadim Rahman Badhan | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Cross-scenario integration review and traceability,Use-case completeness validation and verification | Oyemade Oluwasholape Daniel | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Model training and evaluation: U-Net + ResNet | Md Arman Zaid Efty | 2026-11-27 | 2026-11-27 | done | Task 3: Auto Labelling/Segmentation — Task log |
+| Additional image annotation and inspection for model training | Oyemade Oluwasholape Daniel | 2026-12-15 | 2026-12-15 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Automated labelling and learning pipeline | Team | 2026-11-24 | 2026-12-11 | planned | Planning estimate; task-log training work is completed but pipeline integration not separately confirmed |
 | Integrated coordinated autonomous vehicles and DL | Team | 2026-12-01 | 2026-12-18 | planned | Professor milestone planning |
 | Competition demo preparation and rehearsal | Team | 2026-12-07 | 2026-12-23 | planned | Planning estimate |
@@ -44,6 +45,7 @@ gantt
     Dataset preparation Dataset.zipModel training DeeplabV3 and ResNet50 - :done, 2026-11-27, 2026-11-27
     Cross-scenario integration review and traceabilityUse-case completenes :done, 2026-11-27, 2026-11-27
     Model training and evaluation U-Net ResNet - Md Arman Zaid Efty :done, 2026-11-27, 2026-11-27
+    Additional image annotation and inspection for model training - Oyemad :done, 2026-12-15, 2026-12-15
     Automated labelling and learning pipeline - Team :2026-11-24, 2026-12-11
     Integrated coordinated autonomous vehicles and DL - Team :2026-12-01, 2026-12-18
     Competition demo preparation and rehearsal - Team :2026-12-07, 2026-12-23
@@ -55,6 +57,8 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-16 [02b82eb](https://github.com/SamRB-dev/PrecisionFarming/commit/02b82eb18fb6353f0b04e58c571448f537434892) — Update Task 3 deadline and add additional annotation task
+- 2026-12-16 [60eb7cb](https://github.com/SamRB-dev/PrecisionFarming/commit/60eb7cb75e864d060572fe9760ed5661925b89fc) — chore: refresh project Gantt
 - 2026-12-15 [5efee59](https://github.com/SamRB-dev/PrecisionFarming/commit/5efee59dcf781f493ce8d9e1e67404559731fb4d) — Add 12 newly annotated DJI_0104 images
 - 2026-12-15 [d4316d9](https://github.com/SamRB-dev/PrecisionFarming/commit/d4316d93677702f231f0628ed62c4f02f98e819a) — chore: refresh project Gantt
 - 2026-12-13 [40adfe5](https://github.com/SamRB-dev/PrecisionFarming/commit/40adfe5d0f62171050ba8304c443a7487cf5f916) — chore: refresh project Gantt
@@ -65,8 +69,6 @@ gantt
 - 2026-12-08 [e2027db](https://github.com/SamRB-dev/PrecisionFarming/commit/e2027db9f350e7351dfc5e0a562faa90b58504e1) — chore: refresh project Gantt
 - 2026-12-07 [73709d8](https://github.com/SamRB-dev/PrecisionFarming/commit/73709d85430dcaa826152715104c692ba22207a0) — chore: refresh project Gantt
 - 2026-12-06 [b358457](https://github.com/SamRB-dev/PrecisionFarming/commit/b35845795182f82e1293245ecf42dd85c6b16423) — Merge pull request #12 from SamRB-dev/integrated-uppaal-model
-- 2026-12-06 [87a0fde](https://github.com/SamRB-dev/PrecisionFarming/commit/87a0fde8167a5b16a1b73ee49489cc3119562f42) — chore: refresh project Gantt
-- 2026-12-05 [0679f15](https://github.com/SamRB-dev/PrecisionFarming/commit/0679f1543dd96259c5cad0f1eda4896ec8352312) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
