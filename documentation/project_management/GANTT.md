@@ -55,6 +55,8 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-15 [5efee59](https://github.com/SamRB-dev/PrecisionFarming/commit/5efee59dcf781f493ce8d9e1e67404559731fb4d) — Add 12 newly annotated DJI_0104 images
+- 2026-12-15 [d4316d9](https://github.com/SamRB-dev/PrecisionFarming/commit/d4316d93677702f231f0628ed62c4f02f98e819a) — chore: refresh project Gantt
 - 2026-12-13 [40adfe5](https://github.com/SamRB-dev/PrecisionFarming/commit/40adfe5d0f62171050ba8304c443a7487cf5f916) — chore: refresh project Gantt
 - 2026-12-12 [917dcdf](https://github.com/SamRB-dev/PrecisionFarming/commit/917dcdf9a4fc1f63f5815036c3f1f7bae53a487c) — chore: refresh project Gantt
 - 2026-12-11 [241c1d7](https://github.com/SamRB-dev/PrecisionFarming/commit/241c1d7d99d36cef66f04b39d9c98528dd360a4d) — chore: refresh project Gantt
@@ -65,8 +67,6 @@ gantt
 - 2026-12-06 [b358457](https://github.com/SamRB-dev/PrecisionFarming/commit/b35845795182f82e1293245ecf42dd85c6b16423) — Merge pull request #12 from SamRB-dev/integrated-uppaal-model
 - 2026-12-06 [87a0fde](https://github.com/SamRB-dev/PrecisionFarming/commit/87a0fde8167a5b16a1b73ee49489cc3119562f42) — chore: refresh project Gantt
 - 2026-12-05 [0679f15](https://github.com/SamRB-dev/PrecisionFarming/commit/0679f1543dd96259c5cad0f1eda4896ec8352312) — chore: refresh project Gantt
-- 2026-12-04 [8049341](https://github.com/SamRB-dev/PrecisionFarming/commit/80493411b82489832f8d1158c41c8884436a2647) — chore: refresh project Gantt
-- 2026-12-04 [3afabfc](https://github.com/SamRB-dev/PrecisionFarming/commit/3afabfcff1ef28026b7a3e110df557ac514ac00c) — Add integrated UPPAAL model for all three scenarios
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
