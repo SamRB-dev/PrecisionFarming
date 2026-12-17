@@ -57,6 +57,9 @@ gantt
 
 ## Recent commit activity
 
+- 2026-12-16 [e494064](https://github.com/SamRB-dev/PrecisionFarming/commit/e4940644931a04c4ae34cf86a828a6684cff9da3) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
+- 2026-12-16 [d965313](https://github.com/SamRB-dev/PrecisionFarming/commit/d965313b256fb40ee03bb5eef28357cf9a53d46e) — Update: New annotation appended and dataset v2
+- 2026-12-16 [8d2fbf2](https://github.com/SamRB-dev/PrecisionFarming/commit/8d2fbf2334667f21814db2a04a11ec8088ea3570) — chore: refresh project Gantt
 - 2026-12-16 [aadbf78](https://github.com/SamRB-dev/PrecisionFarming/commit/aadbf78664337e5b840f8495685735ba2295b0f8) — Merge branch 'main' of https://github.com/SamRB-dev/PrecisionFarming
 - 2026-12-16 [7a0a5ca](https://github.com/SamRB-dev/PrecisionFarming/commit/7a0a5ca5bba171000fe67e49c41941a746ef959b) — New batch of annotated data: Restructured
 - 2026-12-16 [8ec4352](https://github.com/SamRB-dev/PrecisionFarming/commit/8ec4352bfba1b5b1a49a7658649c1685f1ce6e1c) — chore: refresh project Gantt
@@ -66,9 +69,6 @@ gantt
 - 2026-12-15 [d4316d9](https://github.com/SamRB-dev/PrecisionFarming/commit/d4316d93677702f231f0628ed62c4f02f98e819a) — chore: refresh project Gantt
 - 2026-12-13 [40adfe5](https://github.com/SamRB-dev/PrecisionFarming/commit/40adfe5d0f62171050ba8304c443a7487cf5f916) — chore: refresh project Gantt
 - 2026-12-12 [917dcdf](https://github.com/SamRB-dev/PrecisionFarming/commit/917dcdf9a4fc1f63f5815036c3f1f7bae53a487c) — chore: refresh project Gantt
-- 2026-12-11 [241c1d7](https://github.com/SamRB-dev/PrecisionFarming/commit/241c1d7d99d36cef66f04b39d9c98528dd360a4d) — chore: refresh project Gantt
-- 2026-12-10 [ac8b912](https://github.com/SamRB-dev/PrecisionFarming/commit/ac8b9127e4422361686e417d957553a2aa5bbcd1) — chore: refresh project Gantt
-- 2026-12-09 [47d1024](https://github.com/SamRB-dev/PrecisionFarming/commit/47d1024068dbcaea4edcec08722ea2474a89c35c) — chore: refresh project Gantt
 
 ## Notes and evidence
 - Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.
