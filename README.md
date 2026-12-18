@@ -8,17 +8,35 @@ We use a drone to survey the field, detect and geolocate suspected weeds, and se
 
 Our next milestone is competition demonstration preparation and rehearsal on **19 December 2026**. We plan to complete the final scientific documentation and final review and packaging during **January 2027**. The January dates are planning windows, not confirmed submission dates.
 
+## Current U Net model evaluation
+
+The current Dataset V2 U Net test results are recorded in [the final test metrics CSV](Final_Model/result/metrics/final_test_results.csv). The best reported configuration in that file is **TTA + 0.40**.
+
+| Metric | Test result |
+|---|---:|
+| Overall pixel accuracy | **97.41%** |
+| Crop IoU | **85.41%** |
+| Weed IoU | **44.33%** |
+| Mean IoU | **64.87%** |
+| Weed precision | **62.76%** |
+| Weed recall | **60.15%** |
+| Weed Dice score | **61.43%** |
+
+Overall pixel accuracy is influenced by the large background and crop regions. Weed IoU, precision, recall, and Dice are therefore important when assessing weed segmentation specifically. The TTA configuration improves the reported test metrics slightly over the Original configuration, while increasing inference latency.
+
+For inference performance, see the [inference speed results](Final_Model/result/metrics/inference_speed_results.csv). The [Final_Model directory](Final_Model/) contains the trained weights, model configuration, inference notebooks, dataset split, and evaluation artefacts.
+
 ## Repository structure
 
 | Directory | Contents |
 |---|---|
-| `.github/` | GitHub Actions workflows and repository automation. |
-| `Final_Model/` | Final U Net inference notebooks, model configuration, weights, dataset split, and results. |
-| `data/` | Selected field images, dataset samples, and annotation exports. |
-| `documentation/` | Lab guide, task log, SysML and UPPAAL scenario models, research papers, and project planning. |
-| `experiments/` | CVAT and Label Studio exports, annotation comparisons, and evaluation results. |
-| `notebooks/` | Dataset analysis, annotation, segmentation training, and model experiments. |
-| `utils/` | Dataset, annotation comparison, and evaluation utilities. |
+| [`.github/`](.github/) | GitHub Actions workflows and repository automation. |
+| [`Final_Model/`](Final_Model/) | Final U Net inference notebooks, model configuration, weights, dataset split, and results. |
+| [`data/`](data/) | Selected field images, dataset samples, and annotation exports. |
+| [`documentation/`](documentation/) | Lab guide, task log, SysML and UPPAAL scenario models, research papers, and project planning. |
+| [`experiments/`](experiments/) | CVAT and Label Studio exports, annotation comparisons, and evaluation results. |
+| [`notebooks/`](notebooks/) | Dataset analysis, annotation, segmentation training, and model experiments. |
+| [`utils/`](utils/) | Dataset, annotation comparison, and evaluation utilities. |
 
 ## Project timeline
 
@@ -58,6 +76,10 @@ gantt
 | Sadim Rahman Badhan | [@SamRB-dev](https://github.com/SamRB-dev) |
 | Md Arman Zaid Efty | [@Azefty](https://github.com/Azefty) |
 | Oyemade Oluwasholape Daniel | [@Oluwasholape](https://github.com/Oluwasholape) |
+
+## Contributing
+
+Want to contribute? Start with the [Contribution Guide](contribution.md). It explains the branch workflow, commits, and pull request review process.
 
 ## Key documents
 
