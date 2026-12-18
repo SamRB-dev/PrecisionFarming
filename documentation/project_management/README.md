@@ -1,13 +1,19 @@
 # Project management
 
-We maintain the project schedule and milestone source data here.
+The project schedule separates recorded completion evidence from forward-looking milestones.
 
-## Directory contents
+## Schedule files
 
-| Path | Purpose |
+| File | Purpose |
 |---|---|
-| `GANTT.md` | Detailed schedule with completed work and planned milestones. |
-| `milestones.csv` | Source data for upcoming milestones. |
-| `generate_gantt.py` | Regenerates the Gantt from the task log and milestone CSV. |
+| [GANTT.md](GANTT.md) | Generated schedule table and visual timeline. |
+| [milestones.csv](milestones.csv) | Source data for planned milestones. |
+| [generate_gantt.py](generate_gantt.py) | Regenerates the Gantt from the task log and milestone data. |
 
-Completed work comes from `documentation/TASK_LOG.md`. Planned milestones remain separate from completion evidence. We exclude Git commit statistics and individual task assignments from the Gantt.
+Completed work is read from [TASK_LOG.md](../TASK_LOG.md). Planned milestones remain separate until their completion is recorded. Update the source files, then run:
+
+```bash
+python documentation/project_management/generate_gantt.py
+```
+
+Do not edit the generated Gantt by hand; regenerate it after changing its sources.
