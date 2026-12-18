@@ -59,20 +59,6 @@ gantt
 | Md Arman Zaid Efty | [@Azefty](https://github.com/Azefty) |
 | Oyemade Oluwasholape Daniel | [@Oluwasholape](https://github.com/Oluwasholape) |
 
-## Git commit distribution
-
-The pie chart shows commits authored by the three human contributors on the repository's `main` branch. The snapshot contains **239 commits** in total. We exclude **37 GitHub Actions automation commits** from the contributor comparison, leaving **202 human authored commits**.
-
-```mermaid
-pie showData
-    title Human authored commits on main
-    "Sadim Rahman Badhan (@SamRB-dev)" : 160
-    "Md Arman Zaid Efty (@Azefty)" : 27
-    "Oyemade Oluwasholape Daniel (@Oluwasholape)" : 15
-```
-
-Commit counts measure repository activity, not task quality or project contribution.
-
 ## Key documents
 
 | Document | Purpose |
