@@ -35,5 +35,6 @@ This log records completed work and deadlines for the ASB project. The **Date co
 | Oyemade Oluwasholape Daniel | Cross-scenario integration review and traceability,Use-case completeness validation and verification | 27 Nov 2026 | 30 Nov 2026 |
 | Md Arman Zaid Efty | Model training and evaluation: U-Net + ResNet | 27 Nov 2026 | 30 Nov 2026 |
 | Oyemade Oluwasholape Daniel | Additional image annotation and inspection for model training | 15 Dec 2026 | Before Christmas |
-
+| Sadim Rahman Badhan | Dataset Compilation: Dataset-v2.zip | 16 Dec 2026 | Before Christmas |
+| Md Arman Zaid Efty | Model update, fine-tuning, and evaluation and inference testing | 17 Dec 2026 | Before Christmas |
 *Add each team member’s scenario-based work and completion date when confirmed.*
