@@ -29,15 +29,15 @@ gantt
     title Precision Farming project schedule
     dateFormat YYYY-MM-DD
     axisFormat %d %b
-    Work package A: sampling observations and manifest :done, 2026-10-27, 2026-10-27
-    Work package B: classes annotations and comparison :done, 2026-10-29, 2026-10-29
-    Work package C: annotation set 1 :done, 2026-10-29, 2026-10-29
-    Work package C: annotation set 2 :done, 2026-10-29, 2026-10-29
+    Work package A, sampling observations and manifest :done, 2026-10-27, 2026-10-27
+    Work package B, classes annotations and comparison :done, 2026-10-29, 2026-10-29
+    Work package C, annotation set 1 :done, 2026-10-29, 2026-10-29
+    Work package C, annotation set 2 :done, 2026-10-29, 2026-10-29
     Individual annotation samples :done, 2026-11-01, 2026-11-01
-    Work package D: dataset validation and audit :done, 2026-11-06, 2026-11-06
-    Scenario 1: field survey and weed detection :done, 2026-11-23, 2026-11-23
-    Scenario 2: task coordination and weed removal :done, 2026-11-20, 2026-11-20
-    Scenario 3: communication failure :done, 2026-11-20, 2026-11-20
+    Work package D, dataset validation and audit :done, 2026-11-06, 2026-11-06
+    Scenario 1, field survey and weed detection :done, 2026-11-23, 2026-11-23
+    Scenario 2, task coordination and weed removal :done, 2026-11-20, 2026-11-20
+    Scenario 3, communication failure :done, 2026-11-20, 2026-11-20
     Dataset preparation and DeepLabV3 training :done, 2026-11-27, 2026-11-27
     Cross scenario integration and verification :done, 2026-11-27, 2026-11-27
     U Net training and evaluation :done, 2026-11-27, 2026-11-27
