@@ -45,8 +45,12 @@ def read_tasks() -> list[dict[str, str]]:
         for line in source_file:  # Process source lines in order.
             if line.startswith("## Task "):  # Detect a new work package.
                 section = line.lstrip("# ").strip()  # Store its heading.
-            if not line.strip().startswith("|"):  # Ignore non-table lines.
-                continue  # Continue parsing.
+                continue  # Skip the heading itself.
+            if line.startswith("## "):  # Detect non-task sections such as milestones.
+                section = ""  # Stop treating following tables as task records.
+                continue  # Skip the section heading.
+            if section not in TASK_IDS or not line.strip().startswith("|"):  # Ignore non-task tables and prose.
+                continue  # Continue parsing only task tables.
             cells = [cell.strip() for cell in line.strip().strip("|").split("|")]  # Split Markdown cells.
             if cells and cells[0] == "Name":  # Skip table headers.
                 continue  # Continue parsing.
