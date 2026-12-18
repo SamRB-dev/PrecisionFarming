@@ -1,11 +1,7 @@
 # Notebooks
 
-Jupyter notebooks used for course work, data inspection, and analysis.
+Jupyter notebooks for the Autonomous Systems B project, including course lab records, dataset inspection, annotation analysis, semantic-segmentation experiments, and model inference.
 
-## Contents
+The notebooks cover different stages of the workflow. Some experiments depend on course datasets or model files stored separately; review each notebook's setup and data paths before execution.
 
-| File | Purpose |
-| --- | --- |
-| `ASB_lab_ADAS_01-updated.ipynb` | Updated course notebook containing the assignment structure and the team's scientific record for ADAS Lab 01. |
-
-The notebook includes the assignment work packages and the team's recorded material.
+The final U-Net inference workflow is maintained in `Final_Model/`.
