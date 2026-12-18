@@ -1,6 +1,6 @@
-# Precision Farming: Project Gantt
+# Autonomous Systems B — Project Gantt
 
-> Generated from `documentation/TASK_LOG.md` and `milestones.csv`. Completed work comes from recorded completion dates. Future milestones remain planned.
+> Generated from documentation/TASK_LOG.md and milestones.csv. Completed work is sourced from the task log; planned milestones are maintained separately.
 
 ## Schedule
 
@@ -31,7 +31,7 @@
 
 ```mermaid
 gantt
-    title Precision Farming: Autonomous Farming System
+    title ASB project schedule
     dateFormat YYYY-MM-DD
     axisFormat %d %b
     Work package A Sampling observations and manifest :done, 2026-10-27, 2026-10-27
@@ -54,11 +54,12 @@ gantt
     Competition demo preparation and rehearsal :2026-12-19, 2026-12-19
     Final scientific documentation :2027-01-01, 2027-01-31
     Final review packaging submission :2027-01-01, 2027-01-31
+
 ```
 
 ## Notes and evidence
-- Completed task names and dates come from `documentation/TASK_LOG.md`.
-- Task log entries without completion dates are excluded from the completed schedule.
-- Planned milestones come from `milestones.csv` and are not represented as completed.
-- January 2027 dates are planning windows because exact completion and submission dates are not confirmed.
-- Individual task assignments and Git commit statistics are intentionally excluded from this Gantt.
+- Completed task names and dates are parsed from documentation/TASK_LOG.md.
+- Task-log rows without completion dates are excluded from the completed schedule.
+- Planned milestones come from milestones.csv and are not represented as completed.
+- Milestone dates are planning windows unless the notes identify an official deadline.
+- Individual task assignments and Git upload statistics are intentionally excluded.
