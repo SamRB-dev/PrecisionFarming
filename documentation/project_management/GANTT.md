@@ -54,7 +54,6 @@ gantt
     Competition demo preparation and rehearsal :2026-12-19, 2026-12-19
     Final scientific documentation :2027-01-01, 2027-01-31
     Final review packaging submission :2027-01-01, 2027-01-31
-
 ```
 
 ## Notes and evidence
