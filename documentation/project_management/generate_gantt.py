@@ -25,8 +25,8 @@ def parse_date(value: str) -> str:
     return ""  # Leave missing or unrecognized dates out of the completed schedule.
 
 # This is what's happening: read completed work from the authoritative task log.
-def read_task_log() -> list[tuple[str, str, str, str, str, str]]:
-    """Extract completed task rows and their recorded owners from the task log."""
+def read_task_log() -> list[tuple[str, str, str, str, str]]:
+    """Extract completed task rows without exposing member-to-task assignments."""
     rows = []  # Store the completed schedule entries.
     section = ""  # Track the current task-log section for provenance.
     for line in TASK_LOG.read_text(encoding="utf-8").splitlines():  # Process the task log line by line.
@@ -41,22 +41,22 @@ def read_task_log() -> list[tuple[str, str, str, str, str, str]]:
             continue  # Move to the next task-log line.
         if len(columns) < 4:  # Ensure the row has owner, task, completion date, and deadline.
             continue  # Ignore incomplete table rows.
-        owner, task, completed, _deadline = columns[:4]  # Read the task fields used by the chart.
+        task, completed = columns[1], columns[2]  # Use only the task and its completion date.
         completion_date = parse_date(completed)  # Normalize the recorded completion date.
         if not completion_date:  # Do not mark work complete without a completion date.
             continue  # Move to the next task-log line.
-        rows.append((task, owner, completion_date, completion_date, "done", f"{section} — Task log"))  # Record completed work.
+        rows.append((task, completion_date, completion_date, "done", section + " — Task log"))  # Record completed work without individual attribution.
     return rows  # Return only task-log entries with recorded completion dates.
 
 # This is what's happening: read planned milestones independently from completed tasks.
-def read_milestones() -> list[tuple[str, str, str, str, str, str]]:
-    """Load planned milestones from the project-management CSV."""
+def read_milestones() -> list[tuple[str, str, str, str, str]]:
+    """Load planned milestones without member-level task assignments."""
     with MILESTONES.open(encoding="utf-8", newline="") as file:  # Open the CSV with newline handling.
         reader = csv.DictReader(file)  # Map each milestone row by its column name.
-        required = {"Task", "Owner", "Start", "End", "Status", "Notes"}  # Define required milestone columns.
+        required = {"Task", "Start", "End", "Status", "Notes"}  # Define required milestone columns.
         if not required.issubset(reader.fieldnames or []):  # Validate the CSV structure.
             raise ValueError(f"{MILESTONES} must contain columns: {', '.join(sorted(required))}")  # Fail with a specific message.
-        return [(row["Task"], row["Owner"], row["Start"], row["End"], row["Status"], row["Notes"]) for row in reader]  # Return milestone records.
+        return [(row["Task"], row["Start"], row["End"], row["Status"], row["Notes"]) for row in reader]  # Return milestone records.
 
 # This is what's happening: create safe, readable labels for Mermaid task names.
 def clean_mermaid(value: str) -> str:
@@ -65,7 +65,7 @@ def clean_mermaid(value: str) -> str:
 
 # This is what's happening: combine the sources and write the Markdown Gantt.
 def main() -> None:
-    """Generate the project schedule without commit-history or upload-statistics sections."""
+    """Generate the project schedule without commit-history or member-task sections."""
     rows = read_task_log() + read_milestones()  # Keep completion evidence separate from future planning.
     lines = [  # Start the Markdown document and schedule table.
         "# Autonomous Systems B — Project Gantt",
@@ -74,15 +74,15 @@ def main() -> None:
         "",
         "## Schedule",
         "",
-        "| Task | Owner | Start | End | Status | Notes |",
-        "|---|---|---|---|---|---|",
+        "| Task | Start | End | Status | Notes |",
+        "|---|---|---|---|---|",
     ]
-    for task, owner, start, end, status, note in rows:  # Add each completed task or planned milestone.
-        lines.append("| " + " | ".join((task, owner, start, end, status, note)) + " |")  # Write its schedule row.
+    for task, start, end, status, note in rows:  # Add each completed task or planned milestone.
+        lines.append("| " + " | ".join((task, start, end, status, note)) + " |")  # Write its schedule row.
     fence = "`" * 3  # Build a Markdown code fence for the Mermaid chart.
     lines.extend(["", "## Timeline", "", fence + "mermaid", "gantt", "    title ASB project schedule", "    dateFormat YYYY-MM-DD", "    axisFormat %d %b"])  # Start the Mermaid Gantt.
-    for task, owner, start, end, status, _note in rows:  # Add a chart line for each schedule row.
-        label = clean_mermaid(f"{task} - {owner}")  # Create the display label.
+    for task, start, end, status, _note in rows:  # Add a chart line for each schedule row.
+        label = clean_mermaid(task)  # Create the display label without contributor names.
         state = "done" if status.lower() == "done" else ("crit" if status.lower() == "official" else "")  # Map status to Mermaid syntax.
         tag = state + ", " if state else ""  # Add a Mermaid status tag only when applicable.
         lines.append(f"    {label} :{tag}{start}, {end}")  # Append the task interval.
@@ -91,11 +91,11 @@ def main() -> None:
         fence,
         "",
         "## Notes and evidence",
-        "- Completed entries and contributor names are parsed from the task tables in documentation/TASK_LOG.md.",
+        "- Completed task names and dates are parsed from documentation/TASK_LOG.md.",
         "- Task-log rows without completion dates are excluded from the completed schedule.",
         "- Planned milestones come from milestones.csv and are not represented as completed.",
         "- Milestone dates are planning windows unless the notes identify an official deadline.",
-        "- This chart intentionally excludes Git upload statistics and member task mapping.",
+        "- Individual task assignments and Git upload statistics are intentionally excluded.",
         "",
     ])
     OUTPUT.write_text("\n".join(lines), encoding="utf-8")  # Write the generated Markdown file.
