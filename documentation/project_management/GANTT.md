@@ -21,6 +21,7 @@
 | Additional image annotation and inspection for model training | 2026-12-15 | 2026-12-15 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Dataset Compilation: Dataset-v2.zip | 2026-12-16 | 2026-12-16 | done | Task 3: Auto Labelling/Segmentation — Task log |
 | Model update, fine-tuning, and evaluation and inference testing | 2026-12-17 | 2026-12-17 | done | Task 3: Auto Labelling/Segmentation — Task log |
+| Automated labelling and learning pipeline | 2026-11-24 | 2026-12-11 | planned | Training work is recorded as completed; pipeline integration is not separately confirmed |
 | Integrated coordinated autonomous vehicles and DL | 2026-12-01 | 2026-12-18 | planned | Professor milestone planning; confirm actual integration status in final review |
 | Competition demo preparation and rehearsal | 2026-12-19 | 2026-12-19 | planned | Preparation and rehearsal target is 19 December 2026 |
 | Final scientific documentation | 2027-01-01 | 2027-01-31 | planned | January 2027 planning window; exact dates are not confirmed |
@@ -48,10 +49,12 @@ gantt
     Additional image annotation and inspection for model training :done, 2026-12-15, 2026-12-15
     Dataset Compilation Dataset-v2.zip :done, 2026-12-16, 2026-12-16
     Model update fine-tuning and evaluation and inference testing :done, 2026-12-17, 2026-12-17
+    Automated labelling and learning pipeline :2026-11-24, 2026-12-11
     Integrated coordinated autonomous vehicles and DL :2026-12-01, 2026-12-18
     Competition demo preparation and rehearsal :2026-12-19, 2026-12-19
     Final scientific documentation :2027-01-01, 2027-01-31
     Final review packaging submission :2027-01-01, 2027-01-31
+
 ```
 
 ## Notes and evidence
