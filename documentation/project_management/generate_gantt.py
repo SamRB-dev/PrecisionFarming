@@ -34,6 +34,7 @@ def normalize_task(value: str) -> str:
         "Dataset.zip)Model training": "Dataset.zip) and model training",
         "traceability,Use-case": "traceability; use-case",
         "(Uppaal, sysml)": "(UPPAAL, SysML)",
+        "class-ID": "class ID",
         "Dataset Compilation:": "Dataset compilation:",
     }
     normalized = value.strip()  # Remove accidental leading and trailing whitespace.
@@ -66,7 +67,7 @@ def read_task_log() -> list[tuple[str, str, str, str, str]]:
             continue  # Move to the next task-log line.
         if not task:  # Require a task description for every completed entry.
             raise ValueError(f"Missing task description in {section}.")  # Fail with source context.
-        rows.append((task, completed, completed, "done", f"{section} — Task log"))  # Store completion evidence without an owner.
+        rows.append((task, completed, completed, "done", f"{section}: Task log"))  # Store completion evidence without an owner.
     return rows  # Return only task-log entries with recorded completion dates.
 
 # This is what's happening: load and validate the forward-looking milestone source.
