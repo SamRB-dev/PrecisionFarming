@@ -18,33 +18,33 @@ gantt
     tickInterval 1week
     todayMarker off
 
-    section Task 1 — Dataset and annotation preparation
-    T1-A — Sampling, observations and manifest :milestone, 2026-10-27, 0d
-    T1-B — Classes, annotations and tool comparison :milestone, 2026-10-29, 0d
-    T1-C1 — annot_list_1 comparison script, images and samples :milestone, 2026-10-29, 0d
-    T1-C2 — annot_list_2 comparison table and samples :milestone, 2026-10-29, 0d
-    T1-C3 — Individual annotation samples :milestone, 2026-11-01, 0d
-    T1-D — Dataset validation and documentation :milestone, 2026-11-06, 0d
+    section Task 1 — Dataset preparation
+    T1-A :milestone, 2026-10-27, 0d
+    T1-B :milestone, 2026-10-29, 0d
+    T1-C1 :milestone, 2026-10-29, 0d
+    T1-C2 :milestone, 2026-10-29, 0d
+    T1-C3 :milestone, 2026-11-01, 0d
+    T1-D :milestone, 2026-11-06, 0d
 
-    section Task 2 — Scenario-based system modelling
-    SC-01 — Field survey and weed detection :milestone, 2026-11-23, 0d
-    SC-02 — Task coordination and weed removal :milestone, 2026-11-20, 0d
-    SC-03 — Communication failure :milestone, 2026-11-20, 0d
+    section Task 2 — Scenario modelling
+    SC-01 :milestone, 2026-11-23, 0d
+    SC-02 :milestone, 2026-11-20, 0d
+    SC-03 :milestone, 2026-11-20, 0d
 
     section Task 3 — Auto-labelling and segmentation
-    T3-A — Dataset preparation and baseline training :milestone, 2026-11-27, 0d
-    T3-B — Cross-scenario review and traceability :milestone, 2026-11-27, 0d
-    T3-C — U-Net training and evaluation :milestone, 2026-11-27, 0d
-    T3-D — Additional image annotation and inspection :milestone, 2026-12-15, 0d
-    T3-E — Dataset-v2 compilation :milestone, 2026-12-16, 0d
-    T3-F — Model update, fine-tuning and inference tests :milestone, 2026-12-17, 0d
+    T3-A :milestone, 2026-11-27, 0d
+    T3-B :milestone, 2026-11-27, 0d
+    T3-C :milestone, 2026-11-27, 0d
+    T3-D :milestone, 2026-12-15, 0d
+    T3-E :milestone, 2026-12-16, 0d
+    T3-F :milestone, 2026-12-17, 0d
 
     section Planned milestones
-    Automated labelling and learning pipeline :2026-11-24, 2026-12-11
-    Integrated coordinated autonomous vehicles and DL :2026-12-01, 2026-12-18
-    Competition demo preparation and rehearsal :milestone, 2026-12-19, 0d
-    Final scientific documentation :2027-01-01, 2027-01-31
-    Final review packaging submission :2027-01-01, 2027-01-31
+    M1 — Auto-labelling pipeline :2026-11-24, 2026-12-11
+    M2 — Vehicle and DL integration :2026-12-01, 2026-12-18
+    M3 — Competition rehearsal :milestone, 2026-12-19, 0d
+    M4 — Final documentation :2027-01-01, 2027-01-31
+    M5 — Final submission :2027-01-01, 2027-01-31
 ```
 
 ## Detailed task register
@@ -79,7 +79,7 @@ gantt
 
 ## How to read this timeline
 
-- **Task IDs** connect compact chart labels to the detailed register. Full task descriptions are reproduced from the task log.
+- **Task IDs** are used as chart labels to avoid collisions; full task descriptions and milestone names are retained in the tables below.
 - **Completed markers** indicate recorded completion dates only; they do not imply task duration or dependency order.
 - **Owners and deadlines** are retained from the task log. Relative deadlines such as “Before Christmas” remain unchanged.
 - **Planned milestones** come from the milestone CSV and remain planned until the source record is updated.
