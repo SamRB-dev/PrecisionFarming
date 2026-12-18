@@ -22,9 +22,9 @@
 | Dataset compilation: `Dataset-v2.zip` | 2026-12-16 | 2026-12-16 | done | Task 3 — Task log |
 | Model update, fine-tuning, evaluation, and inference testing | 2026-12-17 | 2026-12-17 | done | Task 3 — Task log |
 | Integrated coordinated autonomous vehicles and DL | 2026-12-01 | 2026-12-18 | planned | Professor milestone planning; confirm actual integration status in final review |
-| Competition demo preparation and rehearsal | 2026-12-07 | 2026-12-19 | planned | Demo preparation and rehearsal target is 19 December 2026 |
-| Final scientific documentation | 2026-12-14 | 2027-01-15 | planned | Planning window; exact completion date to be confirmed |
-| Final review packaging submission | 2027-01-21 | 2027-01-25 | planned | Planning window; exact official submission date to be confirmed |
+| Competition demo preparation and rehearsal | 2026-12-19 | 2026-12-19 | planned | Preparation and rehearsal target is 19 December 2026 |
+| Final scientific documentation | 2027-01-01 | 2027-01-31 | planned | January 2027 planning window; exact dates are not confirmed |
+| Final review packaging submission | 2027-01-01 | 2027-01-31 | planned | January 2027 planning window; official submission date is not confirmed |
 
 ## Timeline
 
@@ -49,9 +49,9 @@ gantt
     Dataset compilation Dataset-v2 :done, 2026-12-16, 2026-12-16
     Model update fine-tuning evaluation and inference testing :done, 2026-12-17, 2026-12-17
     Integrated autonomous vehicles and DL :2026-12-01, 2026-12-18
-    Competition demo preparation and rehearsal :2026-12-07, 2026-12-19
-    Final scientific documentation :2026-12-14, 2027-01-15
-    Final review packaging submission :2027-01-21, 2027-01-25
+    Competition demo preparation and rehearsal :2026-12-19, 2026-12-19
+    Final scientific documentation :2027-01-01, 2027-01-31
+    Final review packaging submission :2027-01-01, 2027-01-31
 ```
 
 ## Notes and evidence
