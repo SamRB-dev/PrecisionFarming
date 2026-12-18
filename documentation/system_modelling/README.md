@@ -1,27 +1,25 @@
 # System modelling
 
-We organize the system requirements, scenario models, and timed automata verification artefacts here.
+This area contains the system requirements, three scenario models, and the supporting UPPAAL verification and validation records.
 
-## Directory contents
+## System requirements
 
-| Path | Contents |
-|---|---|
-| `Requirements/` | System level requirements diagrams. We preserve requirement IDs across scenario models. |
-| `scenario_01_field_survey_and_weed_detection/` | Field survey and weed detection models. |
-| `scenario_02_task_coordination_and_weed_removal/` | Tractor task coordination and treatment models. |
-| `scenario_03_communication_failure/` | Communication loss and recovery models. |
-| `uppaal/` | Timed automata models and simulation traces. |
+The shared functional and safety requirements are maintained in the [three-scenario guide](../ADAS_Lab02_Updated_Scenario_Guide.md). Editable requirement diagrams and their previews are in [Requirements/](Requirements/).
 
-## Scenario artefacts
+## Scenarios
 
-| Scenario | Directory |
-|---|---|
-| SC 01: Field survey and weed detection | [scenario_01_field_survey_and_weed_detection](scenario_01_field_survey_and_weed_detection/) |
-| SC 02: Task coordination and weed removal | [scenario_02_task_coordination_and_weed_removal](scenario_02_task_coordination_and_weed_removal/) |
-| SC 03: Communication failure | [scenario_03_communication_failure](scenario_03_communication_failure/) |
+| Scenario | Focus | Documentation and models |
+|---|---|---|
+| [SC-01](scenario_01_field_survey_and_weed_detection/README.md) | Drone field survey and weed detection | [Scenario folder](scenario_01_field_survey_and_weed_detection/) |
+| [SC-02](scenario_02_task_coordination_and_weed_removal/README.md) | Task coordination and tractor weed removal | [Scenario folder](scenario_02_task_coordination_and_weed_removal/) |
+| [SC-03](scenario_03_communication_failure/README.md) | Communication failure and safe recovery | [Scenario folder](scenario_03_communication_failure/) |
 
-Each scenario directory should contain its activity diagram, use case diagram, and scenario specific requirement artefacts where available. We retain editable source files alongside rendered exports.
+Each scenario README provides a short overview and links to the available diagrams and UPPAAL model. Editable diagram sources are retained alongside rendered previews where available.
 
-## Naming convention
+## Verification and validation
 
-We use lowercase snake case, scenario prefixes `scenario_01`, `scenario_02`, and `scenario_03`, plus descriptive artefact suffixes such as `activity_diagram`, `use_case_diagram`, and `requirements_diagram`. We keep editable files such as `.drawio` and model source files paired with rendered previews such as `.png`.
+- [UPPAAL models and saved verification queries](uppaal/README.md)
+- [Use-case completeness review](validation/Use_Case_Completeness_Validation_Final.md)
+- [Cross-scenario integration review and traceability](validation/Cross_Scenario_Integration_Review_and_Traceability.md)
+
+A diagram or model describes intended behaviour; a verification claim should always be supported by the corresponding query and result. The current cross-scenario review distinguishes the standalone models from a combined integrated model.

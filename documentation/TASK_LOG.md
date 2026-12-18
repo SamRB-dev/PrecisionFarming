@@ -38,12 +38,13 @@ We use this log to record completed work, official deadlines, and upcoming miles
 | Sadim Rahman Badhan | Dataset compilation, `Dataset-v2.zip` | 16 Dec 2026 | Before Christmas |
 | Md Arman Zaid Efty | Model update, fine tuning, evaluation, and inference testing | 17 Dec 2026 | Before Christmas |
 
-## Upcoming milestones
+## Completed and upcoming milestones
 
-The following milestones remain planned. We will update their status and actual completion dates after each milestone is completed.
+Completed milestones are recorded with their actual completion dates. Remaining targets stay planned until completion is confirmed.
 
 | Milestone | Target date | Status | Notes |
 |---|---|---|---|
-| Competition demonstration preparation and rehearsal | 19 Dec 2026 | Planned | Rehearsal target. |
+| Competition demonstration and rehearsal | 18 Dec 2026 | Completed | Demonstration completed. |
+| Agile team review | 18 Dec 2026 | Completed | Team review completed. |
 | Final scientific documentation | January 2027 | Planned | Exact completion date is not confirmed. |
 | Final review and packaging submission | January 2027 | Planned | Official submission date is not confirmed. |
