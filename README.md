@@ -2,51 +2,40 @@
 
 Team repository for the **Autonomous Systems B (ASB)** precision-farming project at Hochschule Hamm-Lippstadt.
 
-The project explores autonomous systems in precision agriculture, with a focus on field observation, weed detection, task coordination, autonomous treatment, and safe recovery.
+The project develops an autonomous agricultural weed-management workflow: a drone surveys a field, an AI detector identifies and geolocates suspected weeds, a control station coordinates removal tasks, and an autonomous tractor performs treatment while respecting safety and communication-recovery requirements.
 
-## Project status and timeline
+## Project status
 
-As of **1 December 2026**, Task 1 dataset/annotation work, all three scenario assignments, and Task 3 dataset preparation, model training, and cross-scenario verification work are recorded as completed in the task log.
+The repository contains the three scenario models and UPPAAL artefacts, project documentation, field-image annotation examples, and segmentation experiments. The task log records completion dates and the current state of work; the Gantt chart separates completed work from planned milestones.
 
-The next major phase is integration of coordinated autonomous vehicles and the deep-learning approach, followed by competition/demo preparation and final documentation. The [detailed Gantt](documentation/project_management/GANTT.md) includes task owners, logged completion dates, milestones and planning estimates and is refreshed by GitHub Actions.
-
-```mermaid
-gantt
-    title Autonomous Systems B
-    dateFormat YYYY-MM-DD
-    axisFormat %d %b
-    Task 1 dataset and annotation :done, 2026-10-27, 2026-11-06
-    Scenario 3 modelling :done, 2026-11-09, 2026-11-12
-    Scenario 2 modelling and UPPAAL :done, 2026-11-12, 2026-11-20
-    Scenario 1 modelling and UPPAAL :done, 2026-11-23, 2026-11-23
-    Cross-scenario integration and verification :done, 2026-11-24, 2026-11-27
-    Dataset preparation and model training :done, 2026-11-24, 2026-11-27
-    Integrated autonomous vehicles and DL :2026-12-01, 2026-12-18
-    Demo and competition preparation :2026-12-07, 2026-12-23
-    Final documentation :2026-12-14, 2027-01-15
-    Final review and submission :2027-01-21, 2027-01-25
-```
-
-<details>
-<summary>Project tracking links</summary>
-
-- [Detailed Gantt chart](documentation/project_management/GANTT.md)
-- [Task log](documentation/TASK_LOG.md)
-- [Milestone schedule source](documentation/project_management/milestones.csv)
-- [Documentation index](documentation/README.md)
-
-</details>
+The immediate project milestone is **competition demonstration preparation and rehearsal on 19 December 2026**. Final scientific documentation and final review/packaging are planned for January 2027. These future dates are planning windows and should be updated when confirmed.
 
 ## Repository structure
 
-| Directory | Contents |
+| Path | Purpose |
 |---|---|
-| `data/` | Field data, samples, and annotation datasets |
-| `documentation/` | Requirements, scenario models, UPPAAL models, task log, papers, project tracking |
-| `experiments/` | Annotation exports, comparison artefacts and evaluation |
-| `notebooks/` | Coursework and analysis |
-| `utils/` | Reusable utilities |
+| `data/` | Selected field-image samples and annotation exports; full course dataset access is documented separately. |
+| `documentation/` | Lab guide, task log, requirements, scenario models, UPPAAL models, and project planning. |
+| `experiments/` | Annotation-tool exports and visual comparison/evaluation artefacts. |
+| `notebooks/` | Data analysis and segmentation experiments. |
+| `Final_Model/` | Final U-Net model configuration, inference notebook, weights, and evaluation-related files. |
+| `utils/` | Reusable dataset and annotation utilities. |
 
-## Contribution
+## Key project documents
 
-See [contribution.md](contribution.md).
+- [Three-scenario modelling guide](documentation/ADAS_Lab02_Updated_Scenario_Guide.md)
+- [Task log](documentation/TASK_LOG.md)
+- [Project Gantt chart](documentation/project_management/GANTT.md)
+- [Milestone schedule](documentation/project_management/milestones.csv)
+- [System modelling index](documentation/system_modelling/README.md)
+- [Contribution guide](contribution.md)
+
+## Contributors
+
+The project is a collaborative effort by **Sadim Rahman Badhan**, **Md Arman Zaid Efty**, and **Oyemade Oluwasholape Daniel**. Their recorded work packages and completion dates are maintained in the task log. Thank you to all contributors for the systems modelling, dataset preparation, annotation, and model-development work.
+
+## Data and reproducibility
+
+The repository contains selected samples and project artefacts rather than necessarily the complete course dataset. See [data/README.md](data/README.md) for the course data location and access notes. Follow the relevant directory README files before running utilities or notebooks.
+
+For contribution workflow and branch/PR conventions, see [contribution.md](contribution.md).
