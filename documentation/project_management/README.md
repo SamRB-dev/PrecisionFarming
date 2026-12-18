@@ -1,7 +1,13 @@
 # Project management
 
-- [Gantt chart](GANTT.md): generated schedule, contributor names, status, evidence and timeline.
-- [Milestones](milestones.csv): forward-looking schedule.
-- [Generator](generate_gantt.py): rebuilds the chart from the task log, scenario assignments and planning file.
+We maintain the project schedule and milestone source data here.
 
-Task 1 dates come from the task log. Scenario dates shown in the chart are commit-evidence windows only; the task log does not yet record scenario completion dates. Future milestones remain estimates unless marked official.
+## Directory contents
+
+| Path | Purpose |
+|---|---|
+| `GANTT.md` | Detailed schedule with completed work and planned milestones. |
+| `milestones.csv` | Source data for upcoming milestones. |
+| `generate_gantt.py` | Regenerates the Gantt from the task log and milestone CSV. |
+
+Completed work comes from `documentation/TASK_LOG.md`. Planned milestones remain separate from completion evidence. We exclude Git commit statistics and individual task assignments from the Gantt.
