@@ -26,6 +26,21 @@ def parse_date(value: str) -> str:
             continue  # Try the next supported format when parsing fails.
     return ""  # Leave missing or unrecognized task-log dates out of completed work.
 
+# This is what's happening: normalize known formatting issues in task-log descriptions.
+def normalize_task(value: str) -> str:
+    """Improve spacing and capitalization without changing task meaning."""
+    replacements = {  # Correct only formatting inconsistencies found in the task log.
+        "documentation(SugarBeet": "documentation (SugarBeet",
+        "Dataset.zip)Model training": "Dataset.zip) and model training",
+        "traceability,Use-case": "traceability; use-case",
+        "(Uppaal, sysml)": "(UPPAAL, SysML)",
+        "Dataset Compilation:": "Dataset compilation:",
+    }
+    normalized = value.strip()  # Remove accidental leading and trailing whitespace.
+    for source, replacement in replacements.items():  # Apply each documented text correction.
+        normalized = normalized.replace(source, replacement)  # Keep the original task meaning intact.
+    return normalized  # Return the cleaned task description.
+
 # This is what's happening: extract completed tasks from the task log without member mappings.
 def read_task_log() -> list[tuple[str, str, str, str, str]]:
     """Read task names and completion dates while omitting individual task owners."""
@@ -45,7 +60,7 @@ def read_task_log() -> list[tuple[str, str, str, str, str]]:
             continue  # Move to the next task-log line.
         if len(columns) < MIN_TASK_LOG_COLUMNS:  # Reject rows without the expected task-log fields.
             continue  # Ignore incomplete table rows.
-        task = columns[1]  # Read the task name without using the owner field.
+        task = normalize_task(columns[1])  # Clean formatting without using the owner field.
         completed = parse_date(columns[2])  # Normalize the recorded completion date.
         if not completed:  # Do not mark work complete without a recorded completion date.
             continue  # Move to the next task-log line.
