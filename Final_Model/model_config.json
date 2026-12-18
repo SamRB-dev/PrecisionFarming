@@ -1,0 +1,38 @@
+{
+    "model": "U-Net",
+    "encoder": "resnet34",
+    "dataset_images": 114,
+    "training_images": 77,
+    "validation_images": 25,
+    "test_images": 12,
+    "best_epoch": 8,
+    "patch_size": 512,
+    "patch_stride": 512,
+    "image_padding": "edge",
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "classes": {
+        "0": "Background",
+        "1": "Sugar beet",
+        "2": "Weed"
+    },
+    "ignore_index": 255,
+    "use_tta": true,
+    "tta": [
+        "original",
+        "horizontal",
+        "vertical",
+        "both"
+    ],
+    "weed_threshold": 0.4,
+    "decision_rule": "Use weed if probability >= 0.40, else highest nonweed class",
+    "checkpoint": "best_v3_datasetv2.pth"
+}
