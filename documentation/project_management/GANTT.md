@@ -1,50 +1,81 @@
 # Autonomous Systems B — Project Gantt
 
-> Short chart labels map to the full task register below. Task descriptions, owners, completion dates, and deadlines are retained from the source log.
+> Each work package has its own chart. The phase heading sits above its task rows, so labels are not competing with Mermaid section labels.
 
 ## At a glance
 
 - **15 completed task records** across three work packages.
-- **5 planned milestones** shown separately from completed work.
+- **5 planned milestones** shown in a separate chart.
 - Completed tasks are date markers because the task log records completion dates, not start dates or durations.
 
-## Timeline
+## Completed work
+
+### Task 1 — Dataset and annotation preparation
 
 ```mermaid
 gantt
-    title Autonomous Systems B — project timeline
+    title Task 1 — Dataset and annotation preparation
     dateFormat YYYY-MM-DD
     axisFormat %d %b
     tickInterval 1week
     todayMarker off
 
-    section Task 1 — Dataset preparation
-    T1-A :milestone, 2026-10-27, 0d
-    T1-B :milestone, 2026-10-29, 0d
-    T1-C1 :milestone, 2026-10-29, 0d
-    T1-C2 :milestone, 2026-10-29, 0d
-    T1-C3 :milestone, 2026-11-01, 0d
-    T1-D :milestone, 2026-11-06, 0d
+    Sampling, observations and manifest :milestone, 2026-10-27, 0d
+    Classes, annotations and tool comparison :milestone, 2026-10-29, 0d
+    annot_list_1 comparison script, images and samples :milestone, 2026-10-29, 0d
+    annot_list_2 comparison table and samples :milestone, 2026-10-29, 0d
+    Individual annotation samples :milestone, 2026-11-01, 0d
+    Dataset validation and documentation :milestone, 2026-11-06, 0d
+```
 
-    section Task 2 — Scenario modelling
-    SC-01 :milestone, 2026-11-23, 0d
-    SC-02 :milestone, 2026-11-20, 0d
-    SC-03 :milestone, 2026-11-20, 0d
+### Task 2 — Scenario-based system modelling
 
-    section Task 3 — Auto-labelling and segmentation
-    T3-A :milestone, 2026-11-27, 0d
-    T3-B :milestone, 2026-11-27, 0d
-    T3-C :milestone, 2026-11-27, 0d
-    T3-D :milestone, 2026-12-15, 0d
-    T3-E :milestone, 2026-12-16, 0d
-    T3-F :milestone, 2026-12-17, 0d
+```mermaid
+gantt
+    title Task 2 — Scenario-based system modelling
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    tickInterval 1week
+    todayMarker off
 
-    section Planned milestones
-    M1 — Auto-labelling pipeline :2026-11-24, 2026-12-11
-    M2 — Vehicle and DL integration :2026-12-01, 2026-12-18
-    M3 — Competition rehearsal :milestone, 2026-12-19, 0d
-    M4 — Final documentation :2027-01-01, 2027-01-31
-    M5 — Final submission :2027-01-01, 2027-01-31
+    Field survey and weed detection using drone, UPPAAL and SysML :milestone, 2026-11-23, 0d
+    Task coordination and weed removal :milestone, 2026-11-20, 0d
+    Communication failure :milestone, 2026-11-20, 0d
+```
+
+### Task 3 — Auto-labelling and segmentation
+
+```mermaid
+gantt
+    title Task 3 — Auto-labelling and segmentation
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    tickInterval 1week
+    todayMarker off
+
+    Dataset preparation, DeepLabV3+ and ResNet50 training :milestone, 2026-11-27, 0d
+    Cross-scenario review, traceability and verification :milestone, 2026-11-27, 0d
+    U-Net training and evaluation with ResNet :milestone, 2026-11-27, 0d
+    Additional image annotation and inspection :milestone, 2026-12-15, 0d
+    Dataset-v2 compilation :milestone, 2026-12-16, 0d
+    Model update, fine-tuning, evaluation and inference testing :milestone, 2026-12-17, 0d
+```
+
+### Planned milestones
+
+```mermaid
+gantt
+    title Planned project milestones
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    tickInterval 1week
+    todayMarker off
+
+    Automated labelling and learning pipeline :2026-11-24, 2026-12-11
+    Integrated coordinated autonomous vehicles and deep learning :2026-12-01, 2026-12-18
+    Competition demonstration preparation and rehearsal :milestone, 2026-12-19, 0d
+    Final scientific documentation :2027-01-01, 2027-01-31
+    Final review and packaging submission :2027-01-01, 2027-01-31
 ```
 
 ## Detailed task register
@@ -67,7 +98,7 @@ gantt
 | T3-E | Task 3 — Auto-labelling and segmentation | Dataset compilation, `Dataset-v2.zip` | Sadim Rahman Badhan | 2026-12-16 | Before Christmas | Completed |
 | T3-F | Task 3 — Auto-labelling and segmentation | Model update, fine tuning, evaluation, and inference testing | Md Arman Zaid Efty | 2026-12-17 | Before Christmas | Completed |
 
-## Planned milestones
+## Planned milestone register
 
 | Milestone | Target window | Status | Notes |
 |---|---|---|---|
@@ -79,8 +110,8 @@ gantt
 
 ## How to read this timeline
 
-- **Task IDs** are used as chart labels to avoid collisions; full task descriptions and milestone names are retained in the tables below.
+- **Separate charts** put each phase heading above its own task rows, avoiding overlap between phase labels and task labels.
+- **Task IDs** link chart entries to the detailed register; full task descriptions, owners, completion dates, and deadlines remain available below.
 - **Completed markers** indicate recorded completion dates only; they do not imply task duration or dependency order.
-- **Owners and deadlines** are retained from the task log. Relative deadlines such as “Before Christmas” remain unchanged.
-- **Planned milestones** come from the milestone CSV and remain planned until the source record is updated.
+- **Planned milestones** remain planned until the source milestone CSV is updated.
 - **Source of truth:** update the task log or milestone CSV, then run `python documentation/project_management/generate_gantt.py`.
